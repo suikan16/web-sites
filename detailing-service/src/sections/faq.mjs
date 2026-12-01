@@ -7,9 +7,9 @@ export default function faqSection() {
 			<div class="faq-heading reveal">
 				${label('БЕЗ ЛИШНИХ ВОПРОСОВ')}
 				<h2>
-					Перед
+					Уже знаем,
 					<br />
-					<em>знакомством.</em>
+					<em>что вы спросите.</em>
 				</h2>
 				<p>
 					Не нашли свой вопрос?

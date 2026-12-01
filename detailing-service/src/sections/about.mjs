@@ -1,5 +1,5 @@
-import { company as c } from '../data.mjs';
-import { html, icon, label, photo } from '../components.mjs';
+import { company } from '../data.mjs';
+import { html, photo } from '../components.mjs';
 
 export default function aboutSection() {
 	return html`
@@ -7,62 +7,28 @@ export default function aboutSection() {
 			<div class="wrap approach-grid">
 				<div class="approach-photos reveal">
 					<div class="approach-main">
-						${photo('care.jpg', 'Бережный уход за кузовом автомобиля')}
-						<span>ДЕТАЛИ РЕШАЮТ ВСЁ</span>
+						${photo('care.jpg', 'Бережный уход за покрытием автомобиля')}
 					</div>
-					<div class="approach-small">
-						${photo('interior.jpg', 'Кожаная отделка автомобильного салона')}
-					</div>
-					<div class="approach-stamp">
-						DS
-						<span>
-							ВНИМАНИЕ
-							<br />
-							К КАЖДОЙ ДЕТАЛИ
-						</span>
-					</div>
+					<div class="approach-round">${photo('interior.jpg', 'Детали кожаного салона')}</div>
 				</div>
 				<div class="approach-copy reveal">
-					${label('ДЕТЕЙЛИНГ-СЕРВИС')}
+					<p class="section-kicker">Детейлинг-Сервис / Руза</p>
 					<h2>
-						Не просто машина.
+						К машине —
 						<br />
-						<em>Ваша машина.</em>
+						с вниманием.
+						<br />
+						<em>К вам — тоже.</em>
 					</h2>
-					<p class="lead">
-						У каждого автомобиля свой характер.
-						<br />
-						И свой подход к уходу.
+					<p>
+						Неважно, хотите ли вы вернуть блеск кузову, освежить салон или изменить цвет. Хороший
+						уход начинается с понимания вашей задачи.
 					</p>
 					<p>
-						Кузов, салон, фактура и цвет — в деталях складывается то самое ощущение ухоженного
-						автомобиля. Поможем выбрать услуги под вашу задачу: освежить внешний вид, защитить
-						покрытие или подготовить машину к продаже.
+						Осмотрим автомобиль, подберём подходящие услуги и заранее обсудим объём, материалы,
+						сроки и стоимость работ.
 					</p>
-					<div class="principles">
-						<div>
-							${icon('eye')}
-							<span>
-								<strong>Начинаем с осмотра</strong>
-								Подбираем уход под состояние автомобиля.
-							</span>
-						</div>
-						<div>
-							${icon('shield')}
-							<span>
-								<strong>Сначала согласование</strong>
-								Обсуждаем объём, материалы, сроки и стоимость.
-							</span>
-						</div>
-						<div>
-							${icon('check')}
-							<span>
-								<strong>Внимание к результату</strong>
-								Проверяем детали и обсуждаем дальнейший уход.
-							</span>
-						</div>
-					</div>
-					<a class="text-link" href="tel:${c.tel}">Давайте обсудим ваш автомобиль</a>
+					<a class="text-link" href="tel:${company.tel}">Обсудить ваш автомобиль</a>
 				</div>
 			</div>
 		</section>

@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" fill="none"><path d="M10 73 32 29h32c26 0 32 13 22 33-8 17-21 25-43 25H10l9-18h26c12 0 18-4 23-14 3-6 2-9-8-9H43L29 73Z" fill="#122925"/><path d="M89 29h61l-9 17h-36l-3 6h25c16 0 19 8 12 20-6 11-16 15-32 15H64l9-17h39c4 0 7-1 8-4H95c-17 0-19-9-12-22Z" fill="#009d91"/><path d="m39 17 20-8h57l24 8" stroke="#009d91" stroke-width="3" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" fill="none">
+	<title>DS — Детейлинг-Сервис</title>
+	<path d="M10 73 32 29h32c26 0 32 13 22 33-8 17-21 25-43 25H10l9-18h26c12 0 18-4 23-14 3-6 2-9-8-9H43L29 73Z" fill="#FFFFFF" />
+	<path d="M89 29h61l-9 17h-36l-3 6h25c16 0 19 8 12 20-6 11-16 15-32 15H64l9-17h39c4 0 7-1 8-4H95c-17 0-19-9-12-22Z" fill="#FF2B20" />
+	<path d="m39 17 20-8h57l24 8" stroke="#FF2B20" stroke-width="3" stroke-linecap="round" />
+</svg>

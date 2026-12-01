@@ -1,5 +1,6 @@
 /* Component styles are loaded in cascade order. */
 @import url('./styles/base.css');
+@import url('./styles/header.css');
 @import url('./styles/hero.css');
 @import url('./styles/services.css');
 @import url('./styles/sections.css');

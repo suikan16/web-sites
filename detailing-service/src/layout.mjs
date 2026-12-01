@@ -61,8 +61,8 @@ export function layout(
 			<head>
 				<meta charset="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
-				<meta name="theme-color" content="#edf3f1" />
-				<meta name="color-scheme" content="light" />
+				<meta name="theme-color" content="#080808" />
+				<meta name="color-scheme" content="dark" />
 				<title>${esc(title)}</title>
 				<meta name="description" content="${esc(description)}" />
 				<meta
@@ -94,7 +94,6 @@ export function layout(
 				}
 				<link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
 				<link rel="preload" href="/assets/golos.ttf" as="font" type="font/ttf" crossorigin />
-				<link rel="preload" href="/assets/unbounded.ttf" as="font" type="font/ttf" crossorigin />
 				<link rel="stylesheet" href="/style.css" />
 				<script type="module" src="/app.js"></script>
 				${json

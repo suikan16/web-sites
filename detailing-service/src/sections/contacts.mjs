@@ -1,53 +1,82 @@
-import { company as c } from '../data.mjs';
-import { html, external, phone, icon, label, photo } from '../components.mjs';
+import { company } from '../data.mjs';
+import { html, external, icon } from '../components.mjs';
 
 export default function contactsSection() {
 	return html`
 		<section class="contacts-section" id="contacts">
 			<div class="wrap contact-grid">
 				<div class="contact-copy">
-					${label('ЖДЁМ ВАС В РУЗЕ')}
+					<p class="section-kicker">Будем на связи</p>
 					<h2>
-						Забота о машине.
+						Ваш автомобиль.
 						<br />
-						<em>Рядом с вами.</em>
+						<em>Следующая глава.</em>
 					</h2>
-					<a class="contact-phone" href="tel:${c.tel}">${c.phone}</a>
+					<a class="contact-phone" href="tel:${company.tel}">${company.phone}</a>
 					<div class="contact-details">
 						<div>
 							${icon('pin')}
 							<span>
-								<small>Наш адрес</small>
-								Руза, Волоколамское ш., 9А
+								<small>Адрес студии</small>
+								Руза, ${company.address}
 							</span>
 						</div>
 						<div>
 							${icon('clock')}
 							<span>
 								<small>Время работы</small>
-								10:00–18:00 · каждый день
+								${company.hours} · каждый день
 							</span>
 						</div>
+						<div>
+							${icon('car')}
+							<span>Есть парковка</span>
+						</div>
 					</div>
-					<div class="contact-chips">
-						<span>${icon('car')}Есть парковка</span>
-					</div>
-					<div class="contact-actions">
-						<a class="button" href="${c.route}" ${external}>${icon('pin')}Построить маршрут</a>
-						<a class="text-link" href="${c.map}" ${external}>Открыть Яндекс Карты</a>
-					</div>
+					<a class="text-link" href="${company.route}" ${external}>
+						Построить маршрут в Яндекс Картах
+					</a>
 				</div>
-				<div class="contact-visual">
-					${photo('care.jpg', 'Деликатная обработка кузова автомобиля')}
-					<div>
-						<span>ДЕТЕЙЛИНГ-СЕРВИС</span>
-						<strong>
-							Хороший уход
-							<br />
-							видно сразу.
-						</strong>
-						<span>РУЗА / ВОЛОКОЛАМСКОЕ Ш., 9А</span>
+				<div class="contact-request" role="group" aria-labelledby="request-heading">
+					<h3 id="request-heading">
+						Расскажите
+						<br />
+						о вашем автомобиле.
+					</h3>
+					<div class="request-fields">
+						<label for="request-name">
+							Ваше имя
+							<input
+								id="request-name"
+								type="text"
+								placeholder="Как к вам обращаться"
+								autocomplete="off"
+							/>
+						</label>
+						<label for="request-phone">
+							Телефон
+							<input
+								id="request-phone"
+								type="tel"
+								placeholder="+7 (___) ___-__-__"
+								autocomplete="off"
+							/>
+						</label>
+						<label for="request-message">
+							Ваша задача
+							<textarea
+								id="request-message"
+								rows="3"
+								placeholder="Марка автомобиля и интересующая услуга"
+							></textarea>
+						</label>
 					</div>
+					<a class="button request-call" href="tel:${company.tel}">
+						${icon('phone')}Позвонить в студию
+					</a>
+					<p class="request-note">
+						Обращения принимаем по телефону. Данные из этих полей не отправляются и не сохраняются.
+					</p>
 				</div>
 			</div>
 		</section>

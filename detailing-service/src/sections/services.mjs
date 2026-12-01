@@ -1,51 +1,44 @@
-import { company as c, services } from '../data.mjs';
-import { html, label, photo } from '../components.mjs';
+import { company, services } from '../data.mjs';
+import { html, photo } from '../components.mjs';
 
 export default function servicesSection() {
 	return html`
-		<section class="section wrap" id="services">
-			<div class="section-heading reveal">
-				<div>
-					${label('ПОДХОДЯЩИЙ УХОД')}
-					<h2>
-						Больше, чем
-						<br />
-						просто
-						<em>чисто.</em>
-					</h2>
-				</div>
-				<p>
-					От свежести салона до защиты кузова.
+		<section class="section wrap services-section" id="services">
+			<div class="services-intro reveal">
+				<p class="section-kicker">Услуги студии</p>
+				<h2>
+					Уход,
 					<br />
-					Выберите, с чего начнётся преображение
+					который подходит
 					<br />
-					вашего автомобиля.
-				</p>
+					<em>вашей машине.</em>
+				</h2>
+				<p>От чистоты салона до нового цвета кузова. Выберите задачу — мы поможем найти решение.</p>
+				<a class="button" href="tel:${company.tel}">Обсудить уход</a>
 			</div>
-			<div class="service-grid">
+			<div class="service-list reveal">
 				${services
 					.map(
-						(s) => html`
-							<a class="service-card reveal" href="/services/${s.slug}/">
-								<div class="service-image">
-									${photo(s.image, s.name, `service-photo--${s.slug}`)}
-									<span>${s.tag}</span>
-								</div>
-								<div class="service-card-body">
-									<div>
-										<h3>${s.name}</h3>
-										<p>${s.short}</p>
+						(service, index) => html`
+							<details class="service-item" name="studio-services" ${index === 0 ? 'open' : ''}>
+								<summary>
+									<h3>${service.name}</h3>
+									<span class="service-plus" aria-hidden="true"></span>
+								</summary>
+								<div class="service-content">
+									<div class="service-image">
+										${photo(service.image, service.name, `service-photo--${service.slug}`)}
 									</div>
-									<span class="round-plus" aria-hidden="true">+</span>
+									<div class="service-description">
+										<p>${service.description}</p>
+										<a class="text-link" href="/services/${service.slug}/">Подробнее об услуге</a>
+									</div>
 								</div>
-							</a>
+							</details>
 						`,
 					)
 					.join('')}
-			</div>
-			<div class="service-foot">
-				<span>Стоимость — после осмотра, до начала работ.</span>
-				<a class="text-link" href="tel:${c.tel}">Помочь с выбором? Позвоните нам</a>
+				<p class="service-foot">Стоимость и сроки согласуем после осмотра, до начала работ.</p>
 			</div>
 		</section>
 	`;

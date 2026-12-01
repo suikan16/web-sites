@@ -1,0 +1,13 @@
+**/node_modules/
+**/.artifacts/
+**/.env
+**/.env.*
+!**/.env.example
+**/*.log
+**/.DS_Store
+**/Thumbs.db
+*.zip
+*.rar
+/gen Text/
+/gen text+/
+/output/

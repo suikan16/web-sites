@@ -1,0 +1,23 @@
+{
+  "name": "special-wash-detailing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Special Wash Detailing — локальный сайт с защищённой отправкой заявок",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "dev": "node --env-file-if-exists=.env server/index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check server/app.mjs && node --check server/index.mjs && node --check server/notify.mjs && npm test && npm run build"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.2"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}

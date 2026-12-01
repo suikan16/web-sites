@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sedan",
+    "url": "https://media.dealeralchemist.com/jellies/Toyota/Camry/C428189_040_Side.png",
+    "source": "https://www.arlingtontoyota.com/used-vehicles/?make=Toyota&model=Camry",
+    "model": "Toyota Camry",
+    "path": "/assets/cars/sedan.webp",
+    "width": 473,
+    "height": 155,
+    "bytes": 45724,
+    "license": "Manufacturer/dealer catalogue image; rights remain with original copyright owner.",
+    "processing": "Whitespace trimmed; resized for a high-DPI thumbnail; WebP lossless encoding."
+  },
+  {
+    "id": "crossover",
+    "url": "https://admin-web.toyota.com.ec/uploads/medium_diseno_exterior_cd5080ec50.webp",
+    "source": "https://www.toyota.com.ec/modelos/rav4",
+    "model": "Toyota RAV4",
+    "path": "/assets/cars/crossover.webp",
+    "width": 547,
+    "height": 217,
+    "bytes": 48948,
+    "license": "Manufacturer/dealer catalogue image; rights remain with original copyright owner.",
+    "processing": "Whitespace trimmed; resized for a high-DPI thumbnail; WebP lossless encoding."
+  },
+  {
+    "id": "suv",
+    "url": "https://media.toyota-gib.com/web-imgs/models/land-cruiser-200/urj202l-gntakv/web/urj202l-gntakv-main.png",
+    "source": "https://www.toyota-gib.com/fra/ventes-vehicules/moteurs.html",
+    "model": "Toyota Land Cruiser 200",
+    "path": "/assets/cars/suv.webp",
+    "width": 482,
+    "height": 194,
+    "bytes": 58602,
+    "license": "Manufacturer/dealer catalogue image; rights remain with original copyright owner.",
+    "processing": "Whitespace trimmed; resized for a high-DPI thumbnail; WebP lossless encoding."
+  },
+  {
+    "id": "minivan",
+    "url": "https://toyotacanada.scene7.com/is/image/toyotacanada/b26_jrke1c_pl_0040_a?fmt=png-alpha",
+    "source": "https://www.toyota.ca/en/build-price/sienna/",
+    "model": "Toyota Sienna",
+    "path": "/assets/cars/minivan.webp",
+    "width": 639,
+    "height": 240,
+    "bytes": 79004,
+    "license": "Manufacturer/dealer catalogue image; rights remain with original copyright owner.",
+    "processing": "Whitespace trimmed; resized for a high-DPI thumbnail; WebP lossless encoding."
+  }
+]

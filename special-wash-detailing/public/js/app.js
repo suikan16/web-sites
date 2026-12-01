@@ -8,11 +8,13 @@ import {
   getDuration,
   getMoscowNow,
   getBusinessStatus,
+  getAvailableSlots,
   validateRequest,
 } from "/shared/core.mjs?v=4";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+const previewMode = document.documentElement.dataset.preview === "true";
 const bookingDialog = $("#booking-dialog");
 const bookingForm = $("#booking-form");
 const certificateDialog = $("#certificate-dialog");
@@ -136,6 +138,10 @@ function payloadFor(form, type) {
 }
 async function submitRequest(form, type) {
   clearErrors(form);
+  if (previewMode) {
+    status(form, "Это визуальный предпросмотр. Заявки здесь не отправляются.");
+    return;
+  }
   const payload = payloadFor(form, type);
   const errors = validateRequest(payload);
   if (Object.keys(errors).length) {
@@ -252,6 +258,23 @@ async function updateSlots() {
     serviceId: serviceId.value,
     carClass: carClass.value,
   });
+  if (previewMode) {
+    const slots = getAvailableSlots({
+      date: date.value,
+      serviceId: serviceId.value,
+      carClass: carClass.value,
+    });
+    time.replaceChildren(
+      new Option(slots.length ? "Выберите время" : "Выберите другой день", ""),
+    );
+    slots.forEach((slot) => time.add(new Option(slot, slot)));
+    if (slots.includes(previous)) time.value = previous;
+    time.disabled = false;
+    slotState = { ready: true, configured: false };
+    $("#slot-note").textContent =
+      "Предпросмотр: интервалы показаны для примера. Онлайн-запись отключена.";
+    return;
+  }
   const timer = setTimeout(() => controller.abort(), 10_000);
   try {
     const response = await fetch(`/api/availability?${params}`, {
@@ -470,3 +493,11 @@ if (
 
 bookingUI = initBookingUI();
 initVisuals();
+if (previewMode) {
+  $$("#booking-form, #certificate-form").forEach((form) => {
+    const hint = document.createElement("p");
+    hint.className = "fine-print";
+    hint.textContent = "Визуальный предпросмотр. Заявки не отправляются.";
+    form.prepend(hint);
+  });
+}

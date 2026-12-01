@@ -1,10 +1,11 @@
-import { carClasses, services } from "/shared/content.mjs?v=4";
+import { carClasses, services } from "../../shared/content.mjs?v=5";
+import { assetUrl } from "./asset-url.mjs";
 import {
   formatPrice,
   getDuration,
   getMoscowNow,
   getPrice,
-} from "/shared/core.mjs?v=4";
+} from "../../shared/core.mjs?v=5";
 
 const make = (tag, className = "", text = "") => {
   const node = document.createElement(tag);
@@ -57,7 +58,7 @@ export function initBookingUI() {
       button.dataset.value = option.value;
       if (className === "bu-cars") {
         const image = make("img", "bu-car-photo");
-        image.src = option.image;
+        image.src = assetUrl(option.image);
         image.alt = "";
         image.width = 320;
         image.height = 160;

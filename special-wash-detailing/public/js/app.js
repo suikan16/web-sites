@@ -1,7 +1,7 @@
-import { business, carClasses, services } from "/shared/content.mjs?v=4";
+import { business, carClasses, services } from "../../shared/content.mjs?v=5";
 import "./scroll.js";
 import { initVisuals } from "./visuals.js";
-import { initBookingUI } from "./booking-ui.js?v=4";
+import { initBookingUI } from "./booking-ui.js?v=5";
 import {
   formatPrice,
   getPrice,
@@ -10,11 +10,13 @@ import {
   getBusinessStatus,
   getAvailableSlots,
   validateRequest,
-} from "/shared/core.mjs?v=4";
+} from "../../shared/core.mjs?v=5";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
-const previewMode = document.documentElement.dataset.preview === "true";
+const previewMode =
+  document.documentElement.dataset.preview === "true" ||
+  location.hostname.endsWith(".github.io");
 const bookingDialog = $("#booking-dialog");
 const bookingForm = $("#booking-form");
 const certificateDialog = $("#certificate-dialog");

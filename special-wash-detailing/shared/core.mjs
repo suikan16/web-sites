@@ -1,4 +1,4 @@
-import { business, carClasses, services } from "./content.mjs?v=4";
+import { business, carClasses, services } from "./content.mjs?v=5";
 
 const OPEN = 10 * 60;
 const CLOSE = 20 * 60;

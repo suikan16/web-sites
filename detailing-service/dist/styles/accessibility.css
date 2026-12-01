@@ -1,0 +1,49 @@
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	*,
+	*:before,
+	*:after {
+		animation: none !important;
+		transition: none !important;
+	}
+	.will-reveal {
+		opacity: 1;
+		transform: none;
+	}
+	.button:hover {
+		transform: none;
+	}
+}
+@media print {
+	.topbar,
+	.header,
+	.footer,
+	.cookie-notice,
+	.hero-actions,
+	.contact-actions {
+		display: none !important;
+	}
+	.will-reveal {
+		opacity: 1;
+		transform: none;
+	}
+	body {
+		font-size: 12pt;
+	}
+	.section {
+		padding-block: 25px;
+	}
+	a[href^='tel'] {
+		text-decoration: none;
+	}
+}
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}

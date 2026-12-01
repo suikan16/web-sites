@@ -44,7 +44,8 @@ async function inspect(dir = root) {
 			const target = match[1];
 			if (/^(?:https?:|tel:|mailto:)/.test(target)) continue;
 			const [path, fragment] = target.split('#');
-			let linked = path ? new URL(path.replace(/^\//, ''), root) : url;
+			let linked = path ? new URL(path, url) : url;
+			assert.ok(linked.href.startsWith(root.href), `Link leaves the site: ${target}`);
 			if (path.endsWith('/')) linked = new URL('index.html', linked);
 			assert.ok(await exists(linked), `Broken link ${target} in ${url}`);
 			if (fragment && linked.pathname.endsWith('.html')) {

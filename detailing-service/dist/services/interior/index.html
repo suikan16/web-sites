@@ -21,7 +21,7 @@
 			property="og:description"
 			content="Химчистка салона в Рузе: бережная очистка кожи, текстиля и пластика. Детейлинг-Сервис, Волоколамское ш., 9А. Ежедневно 10–18. +7 (915) 045-44-45."
 		/>
-		<meta property="og:image" content="/assets/og.jpg" />
+		<meta property="og:image" content="../../assets/og.jpg" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
 		<meta property="og:image:alt" content="Детейлинг-Сервис — уход за автомобилем в Рузе" />
@@ -31,13 +31,13 @@
 			name="twitter:description"
 			content="Химчистка салона в Рузе: бережная очистка кожи, текстиля и пластика. Детейлинг-Сервис, Волоколамское ш., 9А. Ежедневно 10–18. +7 (915) 045-44-45."
 		/>
-		<meta name="twitter:image" content="/assets/og.jpg" />
+		<meta name="twitter:image" content="../../assets/og.jpg" />
 
-		<link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
-		<link rel="preload" href="/assets/golos.ttf" as="font" type="font/ttf" crossorigin />
-		<link rel="preload" href="/assets/unbounded.ttf" as="font" type="font/ttf" crossorigin />
-		<link rel="stylesheet" href="/style.css" />
-		<script type="module" src="/app.js"></script>
+		<link rel="icon" type="image/svg+xml" href="../../assets/logo.svg" />
+		<link rel="preload" href="../../assets/golos.ttf" as="font" type="font/ttf" crossorigin />
+		<link rel="preload" href="../../assets/unbounded.ttf" as="font" type="font/ttf" crossorigin />
+		<link rel="stylesheet" href="../../style.css" />
+		<script type="module" src="../../app.js"></script>
 
 		<script type="application/ld+json">
 			{
@@ -74,19 +74,27 @@
 					"@type": "OfferCatalog",
 					"name": "Услуги детейлинга",
 					"itemListElement": [
-						{ "@type": "OfferCatalog", "name": "Полировка кузова", "url": "/services/polishing/" },
-						{ "@type": "OfferCatalog", "name": "Химчистка салона", "url": "/services/interior/" },
+						{
+							"@type": "OfferCatalog",
+							"name": "Полировка кузова",
+							"url": "../../services/polishing/"
+						},
+						{
+							"@type": "OfferCatalog",
+							"name": "Химчистка салона",
+							"url": "../../services/interior/"
+						},
 						{
 							"@type": "OfferCatalog",
 							"name": "Антигравийная плёнка",
-							"url": "/services/protection/"
+							"url": "../../services/protection/"
 						},
-						{ "@type": "OfferCatalog", "name": "Автовинил", "url": "/services/vinyl/" },
-						{ "@type": "OfferCatalog", "name": "Оклейка такси", "url": "/services/taxi/" },
+						{ "@type": "OfferCatalog", "name": "Автовинил", "url": "../../services/vinyl/" },
+						{ "@type": "OfferCatalog", "name": "Оклейка такси", "url": "../../services/taxi/" },
 						{
 							"@type": "OfferCatalog",
 							"name": "Предпродажная подготовка",
-							"url": "/services/presale/"
+							"url": "../../services/presale/"
 						}
 					]
 				}
@@ -115,7 +123,7 @@
 		<div class="topbar">
 			<div class="wrap topbar-inner">
 				<span>
-					<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"></use></svg>
+					<svg class="icon" aria-hidden="true"><use href="../../assets/icons.svg#pin"></use></svg>
 					Руза, Волоколамское ш., 9А
 				</span>
 				<span>
@@ -126,22 +134,22 @@
 		</div>
 		<header class="header">
 			<div class="wrap header-inner">
-				<a class="brand" href="/" aria-label="Детейлинг-Сервис — на главную">
-					<img src="/assets/logo.svg" alt="" width="64" height="44" />
+				<a class="brand" href="../../" aria-label="Детейлинг-Сервис — на главную">
+					<img src="../../assets/logo.svg" alt="" width="64" height="44" />
 					<span>
 						ДЕТЕЙЛИНГ
 						<span>СЕРВИС / РУЗА</span>
 					</span>
 				</a>
 				<nav id="navigation" aria-label="Основная навигация">
-					<a href="/#services">Услуги</a>
-					<a href="/#approach">О нас</a>
-					<a href="/#reviews">Отзывы</a>
-					<a href="/#faq">Вопросы</a>
-					<a href="/#contacts">Контакты</a>
+					<a href="../../#services">Услуги</a>
+					<a href="../../#approach">О нас</a>
+					<a href="../../#reviews">Отзывы</a>
+					<a href="../../#faq">Вопросы</a>
+					<a href="../../#contacts">Контакты</a>
 				</nav>
 				<a class="header-phone" href="tel:+79150454445">
-					<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#phone"></use></svg>
+					<svg class="icon" aria-hidden="true"><use href="../../assets/icons.svg#phone"></use></svg>
 					+7 (915) 045-44-45
 				</a>
 				<button
@@ -159,11 +167,11 @@
 		<main id="main">
 			<div class="wrap">
 				<nav class="breadcrumbs" aria-label="Хлебные крошки">
-					<a href="/">Главная</a>
+					<a href="../../">Главная</a>
 
 					<span aria-hidden="true">/</span>
 
-					<a href="/#services">Услуги</a>
+					<a href="../../#services">Услуги</a>
 
 					<span aria-hidden="true">/</span>
 
@@ -188,7 +196,9 @@
 						загрязнений.
 					</p>
 					<a class="button" href="tel:+79150454445">
-						<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#phone"></use></svg>
+						<svg class="icon" aria-hidden="true">
+							<use href="../../assets/icons.svg#phone"></use>
+						</svg>
 						Обсудить стоимость
 					</a>
 					<p class="detail-price">Цена и сроки — после осмотра автомобиля.</p>
@@ -196,7 +206,7 @@
 				<figure>
 					<img
 						class="service-photo--interior"
-						src="/assets/interior-cleaning.jpg"
+						src="../../assets/interior-cleaning.jpg"
 						alt="Химчистка салона"
 						loading="lazy"
 						decoding="async"
@@ -220,25 +230,33 @@
 				</div>
 				<div class="detail-stages">
 					<div>
-						<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#check"></use></svg>
+						<svg class="icon" aria-hidden="true">
+							<use href="../../assets/icons.svg#check"></use>
+						</svg>
 
 						<span>Осмотр обивки и определение материалов</span>
 					</div>
 
 					<div>
-						<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#check"></use></svg>
+						<svg class="icon" aria-hidden="true">
+							<use href="../../assets/icons.svg#check"></use>
+						</svg>
 
 						<span>Подбор средств и проверка на незаметном участке</span>
 					</div>
 
 					<div>
-						<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#check"></use></svg>
+						<svg class="icon" aria-hidden="true">
+							<use href="../../assets/icons.svg#check"></use>
+						</svg>
 
 						<span>Очистка согласованных поверхностей салона</span>
 					</div>
 
 					<div>
-						<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#check"></use></svg>
+						<svg class="icon" aria-hidden="true">
+							<use href="../../assets/icons.svg#check"></use>
+						</svg>
 
 						<span>Сушка и проверка результата</span>
 					</div>
@@ -266,30 +284,30 @@
 						Ещё
 						<em>услуги.</em>
 					</h2>
-					<a class="text-link" href="/#services">Все направления ухода</a>
+					<a class="text-link" href="../../#services">Все направления ухода</a>
 				</div>
 				<div class="related-services">
-					<a href="/services/polishing/">
+					<a href="../../services/polishing/">
 						Полировка кузова
 						<span aria-hidden="true">+</span>
 					</a>
 
-					<a href="/services/protection/">
+					<a href="../../services/protection/">
 						Антигравийная плёнка
 						<span aria-hidden="true">+</span>
 					</a>
 
-					<a href="/services/vinyl/">
+					<a href="../../services/vinyl/">
 						Автовинил
 						<span aria-hidden="true">+</span>
 					</a>
 
-					<a href="/services/taxi/">
+					<a href="../../services/taxi/">
 						Оклейка такси
 						<span aria-hidden="true">+</span>
 					</a>
 
-					<a href="/services/presale/">
+					<a href="../../services/presale/">
 						Предпродажная подготовка
 						<span aria-hidden="true">+</span>
 					</a>
@@ -300,8 +318,8 @@
 		<footer class="footer">
 			<div class="wrap">
 				<div class="footer-top">
-					<a class="brand" href="/">
-						<img src="/assets/logo.svg" alt="Знак DS" width="80" height="55" />
+					<a class="brand" href="../../">
+						<img src="../../assets/logo.svg" alt="Знак DS" width="80" height="55" />
 						<span>
 							ДЕТЕЙЛИНГ
 							<span>СЕРВИС / РУЗА</span>
@@ -319,10 +337,10 @@
 					</div>
 				</div>
 				<div class="footer-links">
-					<a href="/privacy/">Конфиденциальность</a>
-					<a href="/cookies/">Cookie и данные</a>
-					<a href="/terms/">Правовая информация</a>
-					<a href="/requisites/">Реквизиты</a>
+					<a href="../../privacy/">Конфиденциальность</a>
+					<a href="../../cookies/">Cookie и данные</a>
+					<a href="../../terms/">Правовая информация</a>
+					<a href="../../requisites/">Реквизиты</a>
 					<button data-cookie-open>Настройки данных</button>
 				</div>
 				<div class="footer-bottom">
@@ -335,18 +353,18 @@
 
 		<aside class="cookie-notice" aria-label="Данные в браузере" hidden>
 			<div class="cookie-mark">
-				<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#shield"></use></svg>
+				<svg class="icon" aria-hidden="true"><use href="../../assets/icons.svg#shield"></use></svg>
 			</div>
 			<div>
 				<strong>Только необходимое</strong>
 				<p>
 					Без рекламных cookie и аналитики. Запомним только закрытие этого уведомления в вашем
 					браузере.
-					<a href="/cookies/">Подробнее</a>
+					<a href="../../cookies/">Подробнее</a>
 				</p>
 			</div>
 			<button data-cookie-close aria-label="Закрыть уведомление о данных">
-				<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#close"></use></svg>
+				<svg class="icon" aria-hidden="true"><use href="../../assets/icons.svg#close"></use></svg>
 			</button>
 		</aside>
 	</body>

@@ -3,6 +3,7 @@ import { mkdir, cp, readFile, writeFile } from 'node:fs/promises';
 import { format } from 'prettier';
 import { company, services, faq } from '../src/data.mjs';
 import { layout, home, servicePage, legalPage, legal } from '../src/templates.mjs';
+import { relativePageUrls } from '../src/paths.mjs';
 
 let domain = (process.env.SITE_URL || company.domain).replace(/\/$/, '');
 if (
@@ -33,7 +34,7 @@ const write = async (path, text) => {
 	const file = new URL(path, dist);
 	await mkdir(new URL('./', file), { recursive: true });
 	const content = path.endsWith('.html')
-		? await format(text, { ...formatting, parser: 'html' })
+		? await format(relativePageUrls(text, path), { ...formatting, parser: 'html' })
 		: text;
 	await writeFile(file, content);
 };

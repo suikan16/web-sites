@@ -53,37 +53,70 @@
 /* Materials and finish */
 .aesthetic-grid {
 	display: grid;
-	grid-template-columns: 1.1fr 0.8fr;
-	gap: 13%;
-	align-items: start;
-	padding-inline: 5%;
+	grid-template-columns: 1.55fr 1fr;
+	gap: 20px;
+	height: clamp(460px, 42vw, 640px);
 }
-.aesthetic-grid figure:first-child img {
+.aesthetic-card {
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+	border-radius: var(--radius);
+	border: 1px solid #ffffff14;
+	background: #141111;
+}
+.aesthetic-card img {
 	width: 100%;
-	aspect-ratio: 1;
-	border-radius: 50%;
-	object-position: center 61%;
+	height: 100%;
+	transition: transform 1.2s var(--ease);
 }
-.aesthetic-grid figure:last-child {
-	padding-top: 100px;
+.aesthetic-card--wide img {
+	object-position: center 62%;
 }
-.aesthetic-grid figure:last-child img {
-	width: 100%;
-	aspect-ratio: 1;
-	border-radius: 50%;
+.aesthetic-card::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	background:
+		linear-gradient(180deg, transparent 45%, #080808e6 100%),
+		radial-gradient(ellipse at 0% 100%, #7a100e55, transparent 55%);
+	pointer-events: none;
 }
-.aesthetic-grid figcaption {
-	margin-top: 26px;
-	color: var(--muted);
-	font-size: 14px;
-	line-height: 1.7;
+.aesthetic-card:hover img {
+	transform: scale(1.04);
 }
-.aesthetic-grid figcaption span {
-	display: block;
-	color: white;
-	font-size: 26px;
-	margin-bottom: 4px;
-	letter-spacing: -0.035em;
+.aesthetic-card figcaption {
+	position: absolute;
+	z-index: 2;
+	left: clamp(22px, 2.4vw, 36px);
+	right: clamp(22px, 2.4vw, 36px);
+	bottom: clamp(22px, 2.4vw, 34px);
+	display: grid;
+	gap: 6px;
+}
+.aesthetic-index {
+	justify-self: start;
+	margin-bottom: 8px;
+	padding: 5px 12px;
+	border: 1px solid #ffffff40;
+	border-radius: 100px;
+	background: #0808084d;
+	backdrop-filter: blur(10px);
+	color: #fff;
+	font-size: 12px;
+	letter-spacing: 0.08em;
+}
+.aesthetic-title {
+	color: #fff;
+	font-size: clamp(28px, 2.6vw, 40px);
+	line-height: 1.05;
+	letter-spacing: -0.05em;
+}
+.aesthetic-text {
+	color: #d6cecc;
+	font-size: 15px;
+	line-height: 1.6;
 }
 
 /* Red process panel */
@@ -326,9 +359,16 @@ details[open] .faq-plus::after {
 	padding: 10px 0 15px;
 	background: transparent;
 	color: white;
-	outline-offset: 4px;
+	outline: none;
 	font-size: 16px;
 	resize: vertical;
+	transition: border-color 0.25s;
+}
+/* Фокус показываем линией снизу вместо обводки. */
+.request-fields input:focus,
+.request-fields textarea:focus {
+	outline: none;
+	border-bottom-color: var(--accent);
 }
 .request-fields textarea {
 	min-height: 95px;
@@ -341,10 +381,17 @@ details[open] .faq-plus::after {
 	color: #817676;
 	opacity: 1;
 }
-.request-call {
+.request-actions {
+	display: grid;
+	grid-template-columns: 1.4fr 1fr;
+	gap: 12px;
 	margin-top: 25px;
-	width: 100%;
+}
+.request-call {
 	box-shadow: 0 15px 70px #ff160b1c;
+}
+.request-actions .button {
+	padding-inline: 20px;
 }
 .request-note {
 	font-size: 12px;

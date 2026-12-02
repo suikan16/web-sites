@@ -42,7 +42,7 @@ async function inspect(dir = root) {
 		}
 		for (const match of text.matchAll(/(?:href|src)="([^"]+)"/g)) {
 			const target = match[1];
-			if (/^(?:https?:|tel:|mailto:)/.test(target)) continue;
+			if (/^(?:https?:|tel:|sms:|mailto:)/.test(target)) continue;
 			const [path, fragment] = target.split('#');
 			let linked = path ? new URL(path, url) : url;
 			assert.ok(linked.href.startsWith(root.href), `Link leaves the site: ${target}`);

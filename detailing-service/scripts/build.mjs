@@ -30,6 +30,18 @@ const formatting = JSON.parse(
 );
 await mkdir(dist, { recursive: true });
 await cp(new URL('../public/', import.meta.url), dist, { recursive: true });
+// Склеиваем @import в один style.css: браузер не ждёт цепочку из 11 запросов.
+{
+	const entry = new URL('style.css', dist);
+	const source = await readFile(entry, 'utf8');
+	const imports = [...source.matchAll(/@import url\('\.\/(styles\/[^']+)'\);/g)];
+	const parts = await Promise.all(
+		imports.map(async ([, path]) =>
+			(await readFile(new URL(path, dist), 'utf8')).replace(/url\('\.\.\//g, "url('./"),
+		),
+	);
+	await writeFile(entry, parts.join('\n'));
+}
 const write = async (path, text) => {
 	const file = new URL(path, dist);
 	await mkdir(new URL('./', file), { recursive: true });

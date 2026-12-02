@@ -12,6 +12,10 @@ export const company = {
 	ratingsCount: 17,
 	reviewsCount: 9,
 	ratingChecked: '01.12.2026',
+	// Мессенджеры: заполнить, когда владелец подтвердит. Пустые значения не выводятся.
+	// whatsapp — номер без «+» (79150454445), telegram — имя без «@».
+	whatsapp: '',
+	telegram: '',
 	domain: '',
 	legalName: '',
 	inn: '',

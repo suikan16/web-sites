@@ -208,8 +208,8 @@
 		font-size: 15px;
 	}
 	.aesthetic-grid {
-		padding-inline: 0;
-		gap: 50px;
+		gap: 16px;
+		height: 520px;
 	}
 	.process-section {
 		margin: 16px;

@@ -34,7 +34,7 @@
 		<meta name="twitter:image" content="../assets/og.jpg" />
 
 		<link rel="icon" type="image/svg+xml" href="../assets/logo.svg" />
-		<link rel="preload" href="../assets/golos.ttf" as="font" type="font/ttf" crossorigin />
+		<link rel="preload" href="../assets/golos.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="../style.css" />
 		<script type="module" src="../app.js"></script>
 
@@ -263,21 +263,48 @@
 			</div>
 		</footer>
 
+		<nav class="action-bar" aria-label="Быстрая связь">
+			<a class="action-bar-call" href="tel:+79150454445">
+				<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#phone"></use></svg>
+				Позвонить
+			</a>
+
+			<a
+				class="action-bar-ghost"
+				href="https://yandex.ru/maps/?rtext=~55.706299,36.183601&rtt=auto"
+				target="_blank"
+				rel="noopener noreferrer"
+			>
+				<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#pin"></use></svg>
+				Маршрут
+			</a>
+		</nav>
+
 		<aside class="cookie-notice" aria-label="Данные в браузере" hidden>
-			<div class="cookie-mark">
-				<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#shield"></use></svg>
+			<div class="cookie-glow" aria-hidden="true"></div>
+			<div class="cookie-head">
+				<span class="cookie-mark">
+					<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#cookie"></use></svg>
+				</span>
+				<div>
+					<strong>Только необходимое</strong>
+					<span class="cookie-badges">
+						<span>Без рекламы</span>
+						<span>Без аналитики</span>
+					</span>
+				</div>
 			</div>
-			<div>
-				<strong>Только необходимое</strong>
-				<p>
-					Без рекламных cookie и аналитики. Запомним только закрытие этого уведомления в вашем
-					браузере.
-					<a href="../cookies/">Подробнее</a>
-				</p>
+			<p>
+				Сайт не следит за вами. В браузере сохраним только одну отметку о том, что вы закрыли это
+				уведомление.
+			</p>
+			<div class="cookie-actions">
+				<button class="cookie-accept" data-cookie-close>Понятно</button>
+				<a class="cookie-more" href="../cookies/">
+					Подробнее
+					<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#arrow"></use></svg>
+				</a>
 			</div>
-			<button data-cookie-close aria-label="Закрыть уведомление о данных">
-				<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#close"></use></svg>
-			</button>
 		</aside>
 	</body>
 </html>

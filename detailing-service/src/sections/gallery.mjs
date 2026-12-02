@@ -22,18 +22,20 @@ export default function gallerySection() {
 				</p>
 			</div>
 			<div class="aesthetic-grid reveal">
-				<figure>
+				<figure class="aesthetic-card aesthetic-card--wide">
 					${photo('porsche.jpg', 'Детали передней части синего спортивного автомобиля')}
 					<figcaption>
-						<span>Снаружи</span>
-						Глубина цвета и характер линий
+						<span class="aesthetic-index">01</span>
+						<span class="aesthetic-title">Снаружи</span>
+						<span class="aesthetic-text">Глубина цвета и характер линий</span>
 					</figcaption>
 				</figure>
-				<figure>
+				<figure class="aesthetic-card">
 					${photo('interior.jpg', 'Салон с отделкой из натуральной кожи')}
 					<figcaption>
-						<span>Внутри</span>
-						Тактильность, свежесть, комфорт
+						<span class="aesthetic-index">02</span>
+						<span class="aesthetic-title">Внутри</span>
+						<span class="aesthetic-text">Тактильность, свежесть, комфорт</span>
 					</figcaption>
 				</figure>
 			</div>

@@ -71,11 +71,17 @@ export default function contactsSection() {
 							></textarea>
 						</label>
 					</div>
-					<a class="button request-call" href="tel:${company.tel}">
-						${icon('phone')}Позвонить в студию
-					</a>
+					<div class="request-actions">
+						<a class="button request-call" href="sms:${company.tel}" data-request-sms>
+							${icon('message')}Отправить SMS
+						</a>
+						<a class="button button-outline request-phone" href="tel:${company.tel}">
+							${icon('phone')}Позвонить
+						</a>
+					</div>
 					<p class="request-note">
-						Обращения принимаем по телефону. Данные из этих полей не отправляются и не сохраняются.
+						Кнопка откроет SMS на вашем телефоне с уже набранным текстом — останется нажать
+						«Отправить». Сайт ничего не пересылает и не хранит.
 					</p>
 				</div>
 			</div>

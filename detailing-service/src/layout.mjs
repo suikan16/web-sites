@@ -1,6 +1,7 @@
 import privacyNotice from './components/privacy-notice.mjs';
 import footer from './components/footer.mjs';
 import header from './components/header.mjs';
+import actionBar from './components/action-bar.mjs';
 import { company as c, services } from './data.mjs';
 import { esc, html, icon } from './components.mjs';
 export function layout(
@@ -93,7 +94,7 @@ export function layout(
 						: ''
 				}
 				<link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
-				<link rel="preload" href="/assets/golos.ttf" as="font" type="font/ttf" crossorigin />
+				<link rel="preload" href="/assets/golos.woff2" as="font" type="font/woff2" crossorigin />
 				<link rel="stylesheet" href="/style.css" />
 				<script type="module" src="/app.js"></script>
 				${json
@@ -111,7 +112,7 @@ export function layout(
 				<a class="skip-link" href="#main">Перейти к содержимому</a>
 				${header()}
 				<main id="main">${content}</main>
-				${footer()} ${privacyNotice()}
+				${footer()} ${actionBar()} ${privacyNotice()}
 			</body>
 		</html>
 	`;

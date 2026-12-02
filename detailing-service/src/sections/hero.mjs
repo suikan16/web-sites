@@ -8,6 +8,8 @@ export default function heroSection() {
 				<img
 					class="hero-photo"
 					src="/assets/hero-red.jpg"
+					srcset="/assets/hero-red-900.jpg 900w, /assets/hero-red.jpg 1800w"
+					sizes="100vw"
 					alt="Красный спортивный автомобиль в тёмном гараже"
 					width="1800"
 					height="3200"

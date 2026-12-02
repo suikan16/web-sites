@@ -30,5 +30,16 @@ export function relativePageUrls(html, documentPath) {
 		.replace(
 			/\b(href|src|content)="(\/(?!\/)[^"]*)"/g,
 			(_, attribute, value) => `${attribute}="${relativeUrl(value)}"`,
+		)
+		.replace(
+			/\bsrcset="([^"]*)"/g,
+			(_, value) =>
+				`srcset="${value
+					.split(',')
+					.map((item) => {
+						const [url, ...descriptor] = item.trim().split(/\s+/);
+						return [relativeUrl(url), ...descriptor].join(' ');
+					})
+					.join(', ')}"`,
 		);
 }

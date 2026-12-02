@@ -21,6 +21,7 @@
 	.header,
 	.footer,
 	.cookie-notice,
+	.action-bar,
 	.hero-actions,
 	.contact-actions {
 		display: none !important;

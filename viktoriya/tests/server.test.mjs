@@ -10,7 +10,7 @@ test('serves the complete site from a nested directory, without exposing source 
 	for (const prefix of ['', '/viktoriya', '/viktoriya/dist']) {
 		const page = await fetch(`${base}${prefix}/`);
 		assert.equal(page.status, 200);
-		assert.match(await page.text(), /Вернуться/);
+		assert.match(await page.text(), /Время для себя/);
 		for (const path of [
 			'/info/',
 			'/app.js',

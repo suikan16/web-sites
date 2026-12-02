@@ -20,15 +20,18 @@ export function bookingSection() {
 						<br />
 						Остальное обсудим лично.
 					</p>
-					<a
-						class="booking-contact"
-						href="https://t.me/${contact.telegram}"
-						target="_blank"
-						rel="noopener noreferrer"
-					>
-						${icon('telegram')} @${contact.telegram}
-					</a>
-					<span class="booking-note">Запись подтверждается в переписке.</span>
+					<div class="booking-alt">
+						<a href="https://t.me/${contact.telegram}" target="_blank" rel="noopener noreferrer">
+							${icon('telegram')} @${contact.telegram}
+						</a>
+						<a href="tel:${contact.phone}">${icon('phone')} ${contact.phoneLabel}</a>
+						<a href="${contact.dikidi}" target="_blank" rel="noopener noreferrer">
+							${icon('calendar')} Онлайн-запись в DIKIDI
+						</a>
+					</div>
+					<span class="booking-note">
+						Приём ${contact.hours} · запись подтверждается в переписке.
+					</span>
 				</div>
 				<form
 					id="booking-form"
@@ -73,7 +76,7 @@ export function bookingSection() {
 						placeholder="На что хочется обратить внимание?"
 					></textarea>
 					<p class="form-error" id="booking-error" role="alert" hidden></p>
-					<button class="button button-light booking-submit" type="submit">
+					<button class="button button-gold booking-submit" type="submit">
 						Продолжить в Telegram ${icon('telegram')}
 					</button>
 					<p class="form-disclosure">
@@ -98,31 +101,37 @@ export function contactsSection() {
 		<section id="contacts" class="section container contacts">
 			<div class="contacts-photo">
 				<img
-					src="./assets/card-1.jpg"
-					alt="Кабинет массажа: кушетка у окна, чистое бельё и принадлежности для сеанса"
+					src="./assets/cabinet.jpg"
+					alt="Кабинет массажа Виктории: кушетка с полотенцами, мягкий свет и живые растения"
 					width="1024"
-					height="1024"
+					height="1536"
 					loading="lazy"
 				/>
 			</div>
 			<div class="contacts-copy">
-				<p class="eyebrow">Место для спокойствия</p>
+				<p class="eyebrow">Кабинет</p>
 				<h2>
-					Рядом.
+					Тёплый свет.
 					<br />
-					<em>В Электростали.</em>
+					<em>Тишина. Вы.</em>
 				</h2>
 				<p class="lead">
-					Точный адрес и ориентиры
-					<br />
-					отправлю при записи.
+					Уютный частный кабинет в центре Электростали. Точный адрес пришлю при записи.
 				</p>
-				<p>
-					Принимаю по предварительной договорённости.
-					<br />
-					Напишите мне — выберем удобное время.
-				</p>
-				<a class="contact-phone" href="tel:${contact.phone}">${contact.phoneLabel}</a>
+				<dl class="contact-list">
+					<div>
+						<dt>Часы приёма</dt>
+						<dd>${contact.hours}, по записи</dd>
+					</div>
+					<div>
+						<dt>Телефон</dt>
+						<dd><a class="contact-phone" href="tel:${contact.phone}">${contact.phoneLabel}</a></dd>
+					</div>
+					<div>
+						<dt>Город</dt>
+						<dd>${contact.city}, Московская область</dd>
+					</div>
+				</dl>
 				<div class="contact-links">
 					<a
 						class="text-link"
@@ -134,6 +143,9 @@ export function contactsSection() {
 					</a>
 					<a class="text-link" href="${contact.vk}" target="_blank" rel="noopener noreferrer">
 						ВКонтакте
+					</a>
+					<a class="text-link" href="${contact.dikidi}" target="_blank" rel="noopener noreferrer">
+						DIKIDI
 					</a>
 					<a class="text-link" href="${contact.maps}" target="_blank" rel="noopener noreferrer">
 						Отзывы на Яндексе

@@ -26,7 +26,7 @@ document.addEventListener('keydown', (event) => {
 		toggle.focus();
 	}
 });
-matchMedia('(min-width: 801px)').addEventListener('change', closeMenu);
+matchMedia('(min-width: 961px)').addEventListener('change', closeMenu);
 
 const form = document.querySelector('#booking-form');
 const service = document.querySelector('#service');

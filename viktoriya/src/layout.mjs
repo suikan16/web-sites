@@ -10,7 +10,7 @@ export function layout({ title, description, body, isHome = true, siteUrl = '' }
 			<head>
 				<meta charset="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
-				<meta name="theme-color" content="#384b39" />
+				<meta name="theme-color" content="#f5eee4" />
 				<title>${escape(title)}</title>
 				<meta name="description" content="${escape(description)}" />
 				<meta property="og:type" content="website" />
@@ -21,7 +21,7 @@ export function layout({ title, description, body, isHome = true, siteUrl = '' }
 				<link rel="icon" href="${prefix}assets/favicon.svg" type="image/svg+xml" />
 				<link
 					rel="preload"
-					href="${prefix}assets/golos.ttf"
+					href="${prefix}assets/manrope.ttf"
 					as="font"
 					type="font/ttf"
 					crossorigin

@@ -5,50 +5,87 @@ import { icon } from '../components.mjs';
 export function hero() {
 	return html`
 		<section class="hero" aria-labelledby="hero-title">
-			<img
-				class="hero-image"
-				src="./assets/hero.jpg"
-				alt="Расслабляющий массаж плеч и спины"
-				width="1536"
-				height="1024"
-				fetchpriority="high"
-			/>
-			<div class="hero-shade"></div>
-			<div class="container hero-content">
-				<p class="eyebrow">Массаж · Электросталь</p>
-				<h1 id="hero-title">
-					Вернуться
-					<br />
-					к себе.
-					<br />
-					<em>Через заботу.</em>
-				</h1>
-				<p class="hero-description">
-					Оставьте спешку за дверью.
-					<br />
-					Здесь есть время для вас и вашего тела.
-				</p>
-				<a class="button button-light" href="#booking">
-					Выбрать время для себя ${icon('telegram')}
-				</a>
-				<a class="hero-secondary" href="#services">Познакомиться с видами массажа</a>
+			<div class="container hero-inner">
+				<div class="hero-content">
+					<p class="eyebrow">Частный кабинет массажа · ${contact.city}</p>
+					<h1 id="hero-title">
+						Время для себя.
+						<br />
+						<em>Забота для тела.</em>
+					</h1>
+					<p class="hero-description">
+						Классический, расслабляющий, лимфодренажный и балийский массаж в уютном кабинете. Сеанс
+						от 1 300 ₽ — без спешки и только для вас.
+					</p>
+					<div class="hero-actions">
+						<a class="button button-gold" href="#booking">Записаться ${icon('arrow')}</a>
+						<a class="hero-secondary" href="#services">Услуги и цены →</a>
+					</div>
+				</div>
+				<figure class="hero-visual">
+					<img
+						class="hero-image"
+						src="./assets/hero.jpg"
+						alt="Расслабляющий массаж плеч и спины"
+						width="1672"
+						height="941"
+						fetchpriority="high"
+					/>
+					<a
+						class="hero-badge"
+						href="${contact.maps}"
+						target="_blank"
+						rel="noopener noreferrer"
+						aria-label="Рейтинг ${contact.rating} на Яндекс Картах"
+					>
+						<strong>${contact.rating}</strong>
+						<span>
+							<span class="stars" aria-hidden="true">★★★★★</span>
+							Яндекс Карты
+						</span>
+					</a>
+				</figure>
 			</div>
-			<span class="hero-caption">Тишина. Внимание. Прикосновение.</span>
 		</section>
-		<div class="container hero-meta">
-			<span>${icon('pin')} ${contact.city}</span>
-			<span class="meta-middle">Личный приём по предварительной записи</span>
+		<div class="container facts" role="list">
 			<a
-				class="rating"
+				class="fact"
+				role="listitem"
 				href="${contact.maps}"
 				target="_blank"
 				rel="noopener noreferrer"
-				aria-label="Рейтинг 4,9 на Яндекс Картах, данные на ${contact.ratingDate}"
+				aria-label="Рейтинг ${contact.rating} на Яндекс Картах, ${contact.ratingCount}"
 			>
 				<strong>${contact.rating}</strong>
-				<span class="stars" aria-hidden="true">★★★★★</span>
-				<span>на Яндекс Картах</span>
+				<span>
+					<span class="stars" aria-hidden="true">★★★★★</span>
+					Яндекс Карты · ${contact.ratingCount}
+				</span>
 			</a>
+			<div class="fact" role="listitem">
+				<strong>${contact.clients}</strong>
+				<span>
+					клиентов доверили
+					<br />
+					своё тело
+				</span>
+			</div>
+			<div class="fact" role="listitem">
+				<strong>${contact.dikidiRating}</strong>
+				<span>
+					средняя оценка
+					<br />
+					на DIKIDI
+				</span>
+			</div>
+			<div class="fact" role="listitem">
+				<strong>9–21</strong>
+				<span>
+					часы приёма,
+					<br />
+					по записи
+				</span>
+			</div>
 		</div>
 	`;
 }

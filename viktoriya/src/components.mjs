@@ -23,6 +23,10 @@ export function icon(name, className = '') {
 		pin: '<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/>',
 		telegram: '<path d="m3 11 18-7-4 17-6-5-4 3v-6l10-6-8 8"/>',
 		plus: '<path d="M12 5v14M5 12h14"/>',
+		arrow: '<path d="M4 12h16m-6-6 6 6-6 6"/>',
+		phone:
+			'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',
+		calendar: '<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4m8-4v4"/>',
 	};
 	return html`
 		<svg
@@ -43,11 +47,8 @@ export function icon(name, className = '') {
 export function brand(home = './') {
 	return html`
 		<a class="brand" href="${home}" aria-label="Виктория — главная">
-			<span>
-				Виктория
-				<span class="brand-flower">✳</span>
-			</span>
-			<small>частный мастер массажа</small>
+			<span>Виктория</span>
+			<small>массаж · Электросталь</small>
 		</a>
 	`;
 }
@@ -69,9 +70,11 @@ export function header(isHome) {
 				</button>
 				<nav id="navigation" aria-label="Основная навигация">
 					<a href="${prefix}#about">Обо мне</a>
-					<a href="${prefix}#services">Массаж</a>
+					<a href="${prefix}#services">Цены</a>
+					<a href="${prefix}#reviews">Отзывы</a>
+					<a href="${prefix}#gift">Сертификаты</a>
 					<a href="${prefix}#contacts">Контакты</a>
-					<a class="button button-small button-outline" href="${prefix}#booking">Записаться</a>
+					<a class="button button-small button-gold" href="${prefix}#booking">Записаться</a>
 				</nav>
 			</div>
 		</header>
@@ -94,12 +97,14 @@ export function footer(isHome = true) {
 							Telegram
 						</a>
 						<a href="${contact.vk}" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+						<a href="${contact.dikidi}" target="_blank" rel="noopener noreferrer">DIKIDI</a>
+						<a href="tel:${contact.phone}">${contact.phoneLabel}</a>
 					</div>
 				</div>
 				<div class="footer-bottom">
 					<span>© ${new Date().getFullYear()} Виктория · Электросталь</span>
 					<a href="${isHome ? './info/' : './'}">Об использовании сайта</a>
-					<span>По предварительной записи</span>
+					<span>Приём ${contact.hours} по записи</span>
 				</div>
 			</div>
 		</footer>

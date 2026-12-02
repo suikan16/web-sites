@@ -1,6 +1,26 @@
 import { html } from '../template.mjs';
-import { services } from '../../public/content.js';
-import { icon, escape } from '../components.mjs';
+import { serviceGroups, extras } from '../../public/content.js';
+import { escape } from '../components.mjs';
+
+function row(item) {
+	return html`
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">${escape(item.name)}</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">${escape(item.price)}</span>
+			</div>
+			<div class="price-sub">
+				<span>${escape(item.detail)}</span>
+				<span class="price-duration">${escape(item.duration)}</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="${escape(item.name)}">
+				Записаться
+				<span class="visually-hidden">: ${escape(item.name)}</span>
+			</a>
+		</li>
+	`;
+}
 
 export function serviceSection() {
 	return html`
@@ -8,7 +28,7 @@ export function serviceSection() {
 			<div class="container">
 				<div class="section-heading">
 					<div>
-						<p class="eyebrow">Найти свой массаж</p>
+						<p class="eyebrow">Услуги и цены</p>
 						<h2>
 							Что нужно вашему телу
 							<br />
@@ -16,59 +36,40 @@ export function serviceSection() {
 						</h2>
 					</div>
 					<p>
-						От мягкого расслабления до глубокой проработки.
-						<br />
-						Подберём подходящий формат вместе.
-						<br />
-						<span class="muted">Стоимость и длительность уточняйте при записи.</span>
+						Прозрачные цены без скрытых доплат. Не знаете, что выбрать — напишите, подскажу по
+						вашему запросу.
 					</p>
 				</div>
-				<div class="service-layout">
-					<div class="service-visual">
-						<img
-							src="./assets/card-4.jpg"
-							alt="Виктория проводит массаж спины"
-							width="705"
-							height="1025"
-							loading="lazy"
-						/>
-						<div class="service-image-caption">
-							У каждого тела — свой ритм.
-							<br />
-							У каждого сеанса — своё внимание.
-						</div>
-					</div>
-					<div class="service-list">
-						${services
-							.map(
-								(service, index) => html`
-									<details class="service" ${index === 0 ? 'open' : ''}>
-										<summary>
-											<span>
-												<small>${escape(service.tag)}</small>
-												<span class="service-name">${escape(service.name)}</span>
-											</span>
-											${icon('plus')}
-										</summary>
-										<div class="service-description">
-											<p>${escape(service.description)}</p>
-											<a class="text-link" href="#booking" data-service="${escape(service.name)}">
-												Записаться на этот массаж
-											</a>
-										</div>
-									</details>
-								`,
-							)
-							.join('\n')}
-					</div>
+				<div class="price-groups">
+					${serviceGroups
+						.map(
+							(group, index) => html`
+								<div class="price-group">
+									<header>
+										<span class="price-index">0${index + 1}</span>
+										<h3>${escape(group.title)}</h3>
+										<p>${escape(group.note)}</p>
+									</header>
+									<ul>
+										${group.items.map(row).join('')}
+									</ul>
+								</div>
+							`,
+						)
+						.join('')}
 				</div>
-				<div class="service-help">
-					<span>Не знаете, что выбрать?</span>
-					<p>Расскажите о пожеланиях — помогу определиться.</p>
-					<a class="text-link" href="#booking" data-service="Помогите выбрать">
-						Обсудить с Викторией
-					</a>
+				<div class="price-extra">
+					<div>
+						<span class="price-extra-label">+ ${escape(extras.duration)}</span>
+						<strong>${escape(extras.name)}</strong>
+						<p>${escape(extras.detail)}</p>
+					</div>
+					<span class="price-value">${escape(extras.price)}</span>
 				</div>
+				<p class="price-note">
+					Цены указаны по онлайн-прайсу. Точную стоимость курса и комбинированного сеанса уточню при
+					записи.
+				</p>
 			</div>
 		</section>
 	`;

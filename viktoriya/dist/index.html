@@ -4,27 +4,27 @@
 			<head>
 				<meta charset="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
-				<meta name="theme-color" content="#384b39" />
+				<meta name="theme-color" content="#f5eee4" />
 				<title>Виктория — частный мастер массажа в Электростали</title>
-				<meta name="description" content="Массаж в Электростали с личным вниманием к вам. Расслабляющий, спортивный, миофасциальный и другие направления. Запись сообщением Виктории в Telegram." />
+				<meta name="description" content="Частный массаж в Электростали: классический, расслабляющий, лимфодренажный, балийский. Сеанс от 1 300 ₽, рейтинг 4,9 на Яндекс Картах. Запись в Telegram, по телефону или онлайн." />
 				<meta property="og:type" content="website" />
 				<meta property="og:locale" content="ru_RU" />
 				<meta property="og:title" content="Виктория — частный мастер массажа в Электростали" />
-				<meta property="og:description" content="Массаж в Электростали с личным вниманием к вам. Расслабляющий, спортивный, миофасциальный и другие направления. Запись сообщением Виктории в Telegram." />
+				<meta property="og:description" content="Частный массаж в Электростали: классический, расслабляющий, лимфодренажный, балийский. Сеанс от 1 300 ₽, рейтинг 4,9 на Яндекс Картах. Запись в Telegram, по телефону или онлайн." />
 				<meta name="robots" content="noindex, nofollow">
 				<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
 				<link
 					rel="preload"
-					href="./assets/golos.ttf"
+					href="./assets/manrope.ttf"
 					as="font"
 					type="font/ttf"
 					crossorigin
 				/>
 				<link rel="preload" href="./assets/hero.jpg" as="image" fetchpriority="high">
-				<link rel="stylesheet" href="./styles/base.css?v=2dc3bfc778" />
-				<link rel="stylesheet" href="./styles/sections.css?v=3223f8fce7" />
-				<link rel="stylesheet" href="./styles/responsive.css?v=aec228cbf4" />
-				<script type="module" src="./app.js?v=c6dc330cae"></script>
+				<link rel="stylesheet" href="./styles/base.css?v=0344c156a1" />
+				<link rel="stylesheet" href="./styles/sections.css?v=7683cc888b" />
+				<link rel="stylesheet" href="./styles/responsive.css?v=deeff7a048" />
+				<script type="module" src="./app.js?v=8f0bc0c09b"></script>
 			</head>
 			<body>
 				<a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -33,11 +33,8 @@
 			<div class="container header-inner">
 
 		<a class="brand" href="./" aria-label="Виктория — главная">
-			<span>
-				Виктория
-				<span class="brand-flower">✳</span>
-			</span>
-			<small>частный мастер массажа</small>
+			<span>Виктория</span>
+			<small>массаж · Электросталь</small>
 		</a>
 
 				<button
@@ -51,40 +48,31 @@
 				</button>
 				<nav id="navigation" aria-label="Основная навигация">
 					<a href="#about">Обо мне</a>
-					<a href="#services">Массаж</a>
+					<a href="#services">Цены</a>
+					<a href="#reviews">Отзывы</a>
+					<a href="#gift">Сертификаты</a>
 					<a href="#contacts">Контакты</a>
-					<a class="button button-small button-outline" href="#booking">Записаться</a>
+					<a class="button button-small button-gold" href="#booking">Записаться</a>
 				</nav>
 			</div>
 		</header>
 
 				<main id="main">
 		<section class="hero" aria-labelledby="hero-title">
-			<img
-				class="hero-image"
-				src="./assets/hero.jpg"
-				alt="Расслабляющий массаж плеч и спины"
-				width="1536"
-				height="1024"
-				fetchpriority="high"
-			/>
-			<div class="hero-shade"></div>
-			<div class="container hero-content">
-				<p class="eyebrow">Массаж · Электросталь</p>
-				<h1 id="hero-title">
-					Вернуться
-					<br />
-					к себе.
-					<br />
-					<em>Через заботу.</em>
-				</h1>
-				<p class="hero-description">
-					Оставьте спешку за дверью.
-					<br />
-					Здесь есть время для вас и вашего тела.
-				</p>
-				<a class="button button-light" href="#booking">
-					Выбрать время для себя
+			<div class="container hero-inner">
+				<div class="hero-content">
+					<p class="eyebrow">Частный кабинет массажа · Электросталь</p>
+					<h1 id="hero-title">
+						Время для себя.
+						<br />
+						<em>Забота для тела.</em>
+					</h1>
+					<p class="hero-description">
+						Классический, расслабляющий, лимфодренажный и балийский массаж в уютном кабинете. Сеанс
+						от 1 300 ₽ — без спешки и только для вас.
+					</p>
+					<div class="hero-actions">
+						<a class="button button-gold" href="#booking">Записаться
 		<svg
 			class="icon "
 			viewBox="0 0 24 24"
@@ -95,71 +83,121 @@
 			stroke-linejoin="round"
 			aria-hidden="true"
 		>
-			<path d="m3 11 18-7-4 17-6-5-4 3v-6l10-6-8 8"/>
+			<path d="M4 12h16m-6-6 6 6-6 6"/>
 		</svg>
-
-				</a>
-				<a class="hero-secondary" href="#services">Познакомиться с видами массажа</a>
+	</a>
+						<a class="hero-secondary" href="#services">Услуги и цены →</a>
+					</div>
+				</div>
+				<figure class="hero-visual">
+					<img
+						class="hero-image"
+						src="./assets/hero.jpg"
+						alt="Расслабляющий массаж плеч и спины"
+						width="1672"
+						height="941"
+						fetchpriority="high"
+					/>
+					<a
+						class="hero-badge"
+						href="https://yandex.ru/maps/org/viktoriya/142887817344/reviews/"
+						target="_blank"
+						rel="noopener noreferrer"
+						aria-label="Рейтинг 4,9 на Яндекс Картах"
+					>
+						<strong>4,9</strong>
+						<span>
+							<span class="stars" aria-hidden="true">★★★★★</span>
+							Яндекс Карты
+						</span>
+					</a>
+				</figure>
 			</div>
-			<span class="hero-caption">Тишина. Внимание. Прикосновение.</span>
 		</section>
-		<div class="container hero-meta">
-			<span>
-		<svg
-			class="icon "
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.3"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/>
-		</svg>
-	 Электросталь</span>
-			<span class="meta-middle">Личный приём по предварительной записи</span>
+		<div class="container facts" role="list">
 			<a
-				class="rating"
-				href="https://yandex.ru/maps/org/viktoriya/142887817344/"
+				class="fact"
+				role="listitem"
+				href="https://yandex.ru/maps/org/viktoriya/142887817344/reviews/"
 				target="_blank"
 				rel="noopener noreferrer"
-				aria-label="Рейтинг 4,9 на Яндекс Картах, данные на 2 декабря 2026"
+				aria-label="Рейтинг 4,9 на Яндекс Картах, 19 отзывов"
 			>
 				<strong>4,9</strong>
-				<span class="stars" aria-hidden="true">★★★★★</span>
-				<span>на Яндекс Картах</span>
+				<span>
+					<span class="stars" aria-hidden="true">★★★★★</span>
+					Яндекс Карты · 19 отзывов
+				</span>
 			</a>
+			<div class="fact" role="listitem">
+				<strong>250+</strong>
+				<span>
+					клиентов доверили
+					<br />
+					своё тело
+				</span>
+			</div>
+			<div class="fact" role="listitem">
+				<strong>5,0</strong>
+				<span>
+					средняя оценка
+					<br />
+					на DIKIDI
+				</span>
+			</div>
+			<div class="fact" role="listitem">
+				<strong>9–21</strong>
+				<span>
+					часы приёма,
+					<br />
+					по записи
+				</span>
+			</div>
 		</div>
 
 		<section id="about" class="section container about">
+			<figure class="portrait">
+				<img
+					src="./assets/card-2.jpg"
+					alt="Виктория, сертифицированный мастер массажа"
+					width="874"
+					height="874"
+					loading="lazy"
+				/>
+				<figcaption>
+					<span>Виктория</span>
+					сертифицированный специалист по массажу
+				</figcaption>
+			</figure>
 			<div class="about-copy">
 				<p class="eyebrow">Давайте познакомимся</p>
 				<h2>
 					Ваше тело заслуживает
 					<br />
-					<em>внимательного отношения.</em>
+					<em>внимательных рук.</em>
 				</h2>
 				<p class="lead">
-					Я Виктория, частный мастер массажа. Приглашаю вас на сеанс, в котором главное — ваше
-					самочувствие и комфорт.
+					Меня зовут Виктория. Я сертифицированный специалист по массажу и уже помогла более чем 250
+					клиентам снять напряжение и почувствовать себя лучше.
 				</p>
 				<p>
-					Вместе обсудим пожелания, выберем направление и подходящую интенсивность. Можно прийти с
-					конкретным запросом или просто с желанием выдохнуть.
+					Перед сеансом спрашиваю о пожеланиях и подбираю интенсивность. Во время работы сочетаю
+					техники — от мягких расслабляющих до глубокой проработки мышц, использую баночки, гуаша и
+					тейпы, когда это уместно.
 				</p>
+				<ul class="techniques" aria-label="Техники">
+
+								<li>миофасциальный</li>
+
+								<li>спортивный</li>
+
+								<li>восстанавливающий</li>
+
+								<li>с глубокой проработкой мышц</li>
+
+				</ul>
 				<div class="signature">С заботой, Виктория</div>
 			</div>
-			<figure class="portrait">
-				<img
-					src="./assets/card-2.jpg"
-					alt="Виктория, частный мастер массажа"
-					width="874"
-					height="874"
-					loading="lazy"
-				/>
-				<figcaption>Личное внимание. На каждом сеансе.</figcaption>
-			</figure>
 			<div class="benefits">
 				<div>
 
@@ -176,8 +214,8 @@
 			<path d="m3 13 4-6a2 2 0 0 1 3 2l-2 4m13 0-4-6a2 2 0 0 0-3 2l2 4M3 13v5l5 4m13-9v5l-5 4M8 13l4 4 4-4M12 17v5"/>
 		</svg>
 
-					<h3>Один мастер — ваш</h3>
-					<p>Общение и сеанс лично со мной. От первого сообщения до следующей встречи.</p>
+					<h3>Один мастер</h3>
+					<p>От первого сообщения до следующей встречи — вы общаетесь лично со мной.</p>
 				</div>
 				<div>
 
@@ -195,7 +233,7 @@
 		</svg>
 
 					<h3>В вашем ритме</h3>
-					<p>Обсудим пожелания и комфортную интенсивность перед началом.</p>
+					<p>Обсуждаем зоны и комфортную интенсивность до начала. Больно — не обязательно.</p>
 				</div>
 				<div>
 
@@ -212,8 +250,8 @@
 			<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
 		</svg>
 
-					<h3>Время только для вас</h3>
-					<p>Приём по предварительной договорённости, без спешки и ожидания в очереди.</p>
+					<h3>Без очередей</h3>
+					<p>Только предварительная запись. Время сеанса — целиком ваше.</p>
 				</div>
 			</div>
 		</section>
@@ -222,7 +260,7 @@
 			<div class="container">
 				<div class="section-heading">
 					<div>
-						<p class="eyebrow">Найти свой массаж</p>
+						<p class="eyebrow">Услуги и цены</p>
 						<h2>
 							Что нужно вашему телу
 							<br />
@@ -230,216 +268,318 @@
 						</h2>
 					</div>
 					<p>
-						От мягкого расслабления до глубокой проработки.
-						<br />
-						Подберём подходящий формат вместе.
-						<br />
-						<span class="muted">Стоимость и длительность уточняйте при записи.</span>
+						Прозрачные цены без скрытых доплат. Не знаете, что выбрать — напишите, подскажу по
+						вашему запросу.
 					</p>
 				</div>
-				<div class="service-layout">
-					<div class="service-visual">
-						<img
-							src="./assets/card-4.jpg"
-							alt="Виктория проводит массаж спины"
-							width="705"
-							height="1025"
-							loading="lazy"
-						/>
-						<div class="service-image-caption">
-							У каждого тела — свой ритм.
-							<br />
-							У каждого сеанса — своё внимание.
-						</div>
-					</div>
-					<div class="service-list">
+				<div class="price-groups">
 
-									<details class="service" open>
-										<summary>
-											<span>
-												<small>Отдохнуть и переключиться</small>
-												<span class="service-name">Расслабляющий массаж</span>
-											</span>
+								<div class="price-group">
+									<header>
+										<span class="price-index">01</span>
+										<h3>Классика и спина</h3>
+										<p>Когда тянет шею, «забита» спина или просто давно не было массажа.</p>
+									</header>
+									<ul>
 
-		<svg
-			class="icon "
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.3"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="M12 5v14M5 12h14"/>
-		</svg>
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">Классический массаж</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">от 2 000 ₽</span>
+			</div>
+			<div class="price-sub">
+				<span>Основа основ: проработка мышц всего тела в комфортной интенсивности.</span>
+				<span class="price-duration">60 мин</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="Классический массаж">
+				Записаться
+				<span class="visually-hidden">: Классический массаж</span>
+			</a>
+		</li>
 
-										</summary>
-										<div class="service-description">
-											<p>Для спокойной паузы в насыщенном ритме. Мягкая работа с телом, комфортная интенсивность и время для себя.</p>
-											<a class="text-link" href="#booking" data-service="Расслабляющий массаж">
-												Записаться на этот массаж
-											</a>
-										</div>
-									</details>
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">Массаж спины</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">от 1 500 ₽</span>
+			</div>
+			<div class="price-sub">
+				<span>Снимает напряжение после сидячей работы и нагрузок.</span>
+				<span class="price-duration">40 мин</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="Массаж спины">
+				Записаться
+				<span class="visually-hidden">: Массаж спины</span>
+			</a>
+		</li>
 
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">Массаж шейно-воротниковой зоны</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">1 300 ₽</span>
+			</div>
+			<div class="price-sub">
+				<span>Шея, плечи, верх спины — быстро и точечно.</span>
+				<span class="price-duration">30 мин</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="Массаж шейно-воротниковой зоны">
+				Записаться
+				<span class="visually-hidden">: Массаж шейно-воротниковой зоны</span>
+			</a>
+		</li>
 
-									<details class="service" >
-										<summary>
-											<span>
-												<small>Внимание к каждой зоне</small>
-												<span class="service-name">Миофасциальный массаж</span>
-											</span>
+									</ul>
+								</div>
 
-		<svg
-			class="icon "
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.3"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="M12 5v14M5 12h14"/>
-		</svg>
+								<div class="price-group">
+									<header>
+										<span class="price-index">02</span>
+										<h3>Расслабление</h3>
+										<p>Медленный ритм, тёплые руки и полтора часа тишины.</p>
+									</header>
+									<ul>
 
-										</summary>
-										<div class="service-description">
-											<p>Внимательная работа с мышцами и фасциями. Зоны и интенсивность обсуждаем перед сеансом, ориентируясь на ваши ощущения.</p>
-											<a class="text-link" href="#booking" data-service="Миофасциальный массаж">
-												Записаться на этот массаж
-											</a>
-										</div>
-									</details>
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">Расслабляющий массаж</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">от 3 000 ₽</span>
+			</div>
+			<div class="price-sub">
+				<span>Мягкие длинные движения, чтобы выдохнуть и переключиться.</span>
+				<span class="price-duration">60 мин</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="Расслабляющий массаж">
+				Записаться
+				<span class="visually-hidden">: Расслабляющий массаж</span>
+			</a>
+		</li>
 
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">Релакс для нервной системы</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">3 000 ₽</span>
+			</div>
+			<div class="price-sub">
+				<span>Глубокое расслабление всего тела для тех, кто устал.</span>
+				<span class="price-duration">90 мин</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="Релакс для нервной системы">
+				Записаться
+				<span class="visually-hidden">: Релакс для нервной системы</span>
+			</a>
+		</li>
 
-									<details class="service" >
-										<summary>
-											<span>
-												<small>После активного дня</small>
-												<span class="service-name">Спортивный массаж</span>
-											</span>
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">Балийский массаж всего тела</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">2 500 ₽</span>
+			</div>
+			<div class="price-sub">
+				<span>Сочетание плавных и ритмичных техник, тело и голова отдыхают.</span>
+				<span class="price-duration">60 мин</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="Балийский массаж всего тела">
+				Записаться
+				<span class="visually-hidden">: Балийский массаж всего тела</span>
+			</a>
+		</li>
 
-		<svg
-			class="icon "
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.3"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="M12 5v14M5 12h14"/>
-		</svg>
+									</ul>
+								</div>
 
-										</summary>
-										<div class="service-description">
-											<p>Для тех, у кого движение — часть жизни. Обсудим вашу активность, привычные нагрузки и пожелания к сеансу.</p>
-											<a class="text-link" href="#booking" data-service="Спортивный массаж">
-												Записаться на этот массаж
-											</a>
-										</div>
-									</details>
+								<div class="price-group">
+									<header>
+										<span class="price-index">03</span>
+										<h3>Тело и силуэт</h3>
+										<p>Для лёгкости, тонуса и красивого контура.</p>
+									</header>
+									<ul>
 
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">Лимфодренажный массаж</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">от 2 000 ₽</span>
+			</div>
+			<div class="price-sub">
+				<span>Бережный ритм для лёгкости в теле и меньшей отёчности.</span>
+				<span class="price-duration">60 мин</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="Лимфодренажный массаж">
+				Записаться
+				<span class="visually-hidden">: Лимфодренажный массаж</span>
+			</a>
+		</li>
 
-									<details class="service" >
-										<summary>
-											<span>
-												<small>Бережный ритм</small>
-												<span class="service-name">Лимфодренажный массаж</span>
-											</span>
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">Карамельная липопластика</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">2 000 ₽</span>
+			</div>
+			<div class="price-sub">
+				<span>Моделирующая техника для проблемных зон.</span>
+				<span class="price-duration">60 мин</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="Карамельная липопластика">
+				Записаться
+				<span class="visually-hidden">: Карамельная липопластика</span>
+			</a>
+		</li>
 
-		<svg
-			class="icon "
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.3"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="M12 5v14M5 12h14"/>
-		</svg>
+		<li class="price-row">
+			<div class="price-main">
+				<span class="price-name">Массаж рук с парафином</span>
+				<span class="price-dots" aria-hidden="true"></span>
+				<span class="price-value">1 200 ₽</span>
+			</div>
+			<div class="price-sub">
+				<span>Уход и расслабление для кистей — приятное дополнение.</span>
+				<span class="price-duration">30 мин</span>
+			</div>
+			<a class="price-book" href="#booking" data-service="Массаж рук с парафином">
+				Записаться
+				<span class="visually-hidden">: Массаж рук с парафином</span>
+			</a>
+		</li>
 
-										</summary>
-										<div class="service-description">
-											<p>Ритмичные массажные приёмы и бережный подход. Возможность проведения и формат сеанса уточним лично.</p>
-											<a class="text-link" href="#booking" data-service="Лимфодренажный массаж">
-												Записаться на этот массаж
-											</a>
-										</div>
-									</details>
+									</ul>
+								</div>
 
-
-									<details class="service" >
-										<summary>
-											<span>
-												<small>С заботой о себе</small>
-												<span class="service-name">Восстанавливающий массаж</span>
-											</span>
-
-		<svg
-			class="icon "
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.3"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="M12 5v14M5 12h14"/>
-		</svg>
-
-										</summary>
-										<div class="service-description">
-											<p>Сеанс с учётом вашего ритма жизни и пожеланий. Перед записью расскажите, каким зонам хочется уделить внимание.</p>
-											<a class="text-link" href="#booking" data-service="Восстанавливающий массаж">
-												Записаться на этот массаж
-											</a>
-										</div>
-									</details>
-
-
-									<details class="service" >
-										<summary>
-											<span>
-												<small>Индивидуальная интенсивность</small>
-												<span class="service-name">Массаж с глубокой проработкой мышц</span>
-											</span>
-
-		<svg
-			class="icon "
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.3"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="M12 5v14M5 12h14"/>
-		</svg>
-
-										</summary>
-										<div class="service-description">
-											<p>Более интенсивная работа с выбранными зонами. Глубину воздействия и комфортный темп согласуем перед началом.</p>
-											<a class="text-link" href="#booking" data-service="Массаж с глубокой проработкой мышц">
-												Записаться на этот массаж
-											</a>
-										</div>
-									</details>
-
-					</div>
 				</div>
-				<div class="service-help">
-					<span>Не знаете, что выбрать?</span>
-					<p>Расскажите о пожеланиях — помогу определиться.</p>
-					<a class="text-link" href="#booking" data-service="Помогите выбрать">
-						Обсудить с Викторией
+				<div class="price-extra">
+					<div>
+						<span class="price-extra-label">+ 15 мин</span>
+						<strong>Дополнение к сеансу</strong>
+						<p>Гуаша, вакуумные банки, блейды, скрабы, кинезиотейпирование.</p>
+					</div>
+					<span class="price-value">500 ₽</span>
+				</div>
+				<p class="price-note">
+					Цены указаны по онлайн-прайсу. Точную стоимость курса и комбинированного сеанса уточню при
+					записи.
+				</p>
+			</div>
+		</section>
+
+		<section id="reviews" class="section reviews-section">
+			<div class="container">
+				<div class="section-heading">
+					<div>
+						<p class="eyebrow">Отзывы</p>
+						<h2>
+							Говорят те,
+							<br />
+							<em>кто уже был.</em>
+						</h2>
+					</div>
+					<a class="reviews-score" href="https://yandex.ru/maps/org/viktoriya/142887817344/reviews/" target="_blank" rel="noopener noreferrer">
+						<strong>4,9</strong>
+						<span>
+							<span class="stars" aria-hidden="true">★★★★★</span>
+							19 отзывов на Яндекс Картах
+							<em>Читать все →</em>
+						</span>
+					</a>
+				</div>
+				<div class="reviews-grid">
+
+								<figure class="review">
+									<span class="review-mark" aria-hidden="true">“</span>
+									<blockquote>Долго выбирал мастера и сомневался. После сеанса стало ясно: это не просто массаж, а глубокая работа с телом. Ушло напряжение в спине и шее, результат держится.</blockquote>
+									<figcaption>
+										<strong>Роман</strong>
+										<span>Яндекс Карты</span>
+									</figcaption>
+								</figure>
+
+								<figure class="review">
+									<span class="review-mark" aria-hidden="true">“</span>
+									<blockquote>Виктория — специалист с золотыми руками. Я думала, что привести тело в порядок — это больно, оказалось, страдать необязательно.</blockquote>
+									<figcaption>
+										<strong>Марина</strong>
+										<span>DIKIDI</span>
+									</figcaption>
+								</figure>
+
+								<figure class="review">
+									<span class="review-mark" aria-hidden="true">“</span>
+									<blockquote>Хожу к Виктории регулярно. Помогла практически избавиться от холки и согнать отёки.</blockquote>
+									<figcaption>
+										<strong>Наталья</strong>
+										<span>Яндекс Карты</span>
+									</figcaption>
+								</figure>
+
+								<figure class="review">
+									<span class="review-mark" aria-hidden="true">“</span>
+									<blockquote>Много пользовался услугами массажистов, но так, как делает Виктория, ещё не встречал. Каждый сеанс — с каким-то новым приёмом.</blockquote>
+									<figcaption>
+										<strong>Сергей</strong>
+										<span>Яндекс Карты</span>
+									</figcaption>
+								</figure>
+
+								<figure class="review">
+									<span class="review-mark" aria-hidden="true">“</span>
+									<blockquote>Владеет разными техниками и комбинирует их во время сеанса. После массажа в теле лёгкость, в голове — ясность.</blockquote>
+									<figcaption>
+										<strong>Ольга</strong>
+										<span>Яндекс Карты</span>
+									</figcaption>
+								</figure>
+
+								<figure class="review">
+									<span class="review-mark" aria-hidden="true">“</span>
+									<blockquote>Боялась, что будет больно… но нет! Было приятно.</blockquote>
+									<figcaption>
+										<strong>Клиентка</strong>
+										<span>DIKIDI</span>
+									</figcaption>
+								</figure>
+
+				</div>
+			</div>
+		</section>
+
+		<section id="gift" class="gift-section">
+			<div class="container gift-inner">
+				<div class="gift-card" aria-hidden="true">
+					<span class="gift-card-top">Подарочный сертификат</span>
+					<span class="gift-card-name">Виктория</span>
+					<span class="gift-card-bottom">массаж · Электросталь</span>
+				</div>
+				<div class="gift-copy">
+					<p class="eyebrow">Подарок, который чувствуешь</p>
+					<h2>
+						Час заботы —
+						<br />
+						<em>в подарок.</em>
+					</h2>
+					<p>
+						Сертификат на любую сумму или конкретный массаж. Хороший подарок маме, подруге или
+						близкому человеку, который давно не отдыхал.
+					</p>
+					<a class="button button-outline" href="#booking" data-service="Подарочный сертификат">
+						Заказать сертификат
+		<svg
+			class="icon "
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			stroke-width="1.3"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+			aria-hidden="true"
+		>
+			<path d="M4 12h16m-6-6 6 6-6 6"/>
+		</svg>
+
 					</a>
 				</div>
 			</div>
@@ -447,85 +587,52 @@
 
 		<section class="pause-section">
 			<div class="container pause-inner">
-
-		<svg
-			class="icon "
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.3"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="M20 4c-9-1-16 3-16 10a6 6 0 0 0 6 6c7 0 11-7 10-16Z"/><path d="M4 20 15 9M9 15v-5m0 5h5"/>
-		</svg>
-
 				<p>
 					Иногда лучшее, что можно сделать —
 					<br />
 					<em>позволить себе остановиться.</em>
 				</p>
-				<span>И посвятить немного времени себе.</span>
 			</div>
 		</section>
 		<section class="section container process">
 			<div class="section-heading">
 				<div>
-					<p class="eyebrow">Всё начинается с сообщения</p>
+					<p class="eyebrow">Как записаться</p>
 					<h2>
 						До встречи —
 						<br />
-						<em>всего несколько слов.</em>
+						<em>три простых шага.</em>
 					</h2>
 				</div>
-				<a class="button button-outline" href="#booking">Написать Виктории
-		<svg
-			class="icon "
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.3"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="m3 11 18-7-4 17-6-5-4 3v-6l10-6-8 8"/>
-		</svg>
-	</a>
 			</div>
-			<div class="process-grid">
-				<div>
-					<span class="step-marker"></span>
-					<h3>Расскажите о пожеланиях</h3>
-					<p>Выберите массаж или попросите помочь. Напишите день и время, когда вам удобно.</p>
-				</div>
-				<div>
-					<span class="step-marker"></span>
-					<h3>Договоримся лично</h3>
-					<p>В переписке обсудим детали, стоимость, длительность и подтвердим время.</p>
-				</div>
-				<div>
-					<span class="step-marker"></span>
-					<h3>Приходите на сеанс</h3>
-					<p>Я отправлю адрес и подскажу, как добраться. Перед началом обсудим ваш комфорт.</p>
-				</div>
-			</div>
+			<ol class="process-grid">
+				<li>
+					<span class="step-number">01</span>
+					<h3>Напишите</h3>
+					<p>Выберите массаж и удобное время — через форму, звонок или DIKIDI.</p>
+				</li>
+				<li>
+					<span class="step-number">02</span>
+					<h3>Договоримся</h3>
+					<p>Подтвержу время, отвечу на вопросы и пришлю адрес кабинета.</p>
+				</li>
+				<li>
+					<span class="step-number">03</span>
+					<h3>Отдыхайте</h3>
+					<p>Перед началом обсудим зоны и интенсивность. Дальше — только тишина и забота.</p>
+				</li>
+			</ol>
 		</section>
 		<section class="section faq-section">
 			<div class="container faq-layout">
 				<div>
-					<p class="eyebrow">Перед первой встречей</p>
+					<p class="eyebrow">Вопросы</p>
 					<h2>
 						Можно
 						<br />
 						<em>спросить.</em>
 					</h2>
-					<p>
-						А если вашего вопроса здесь нет,
-						<br />
-						я отвечу лично.
-					</p>
+					<p>Если вашего вопроса здесь нет, отвечу лично.</p>
 					<a
 						class="text-link"
 						href="https://t.me/vika_masssage"
@@ -538,7 +645,7 @@
 				<div class="faq-list">
 
 								<details class="faq">
-									<summary>Как записаться на массаж?
+									<summary>Сколько стоит массаж?
 		<svg
 			class="icon "
 			viewBox="0 0 24 24"
@@ -552,12 +659,12 @@
 			<path d="M12 5v14M5 12h14"/>
 		</svg>
 	</summary>
-									<p>Выберите направление и напишите удобное время в форме ниже. Откроется личный чат со мной в Telegram с подготовленным сообщением. Отправьте его, и мы договоримся о встрече. Можно также позвонить.</p>
+									<p>От 1 300 ₽ за шейно-воротниковую зону до 3 000 ₽ за полуторачасовой релакс. Полный прайс — в разделе «Услуги и цены» выше. Стоимость курса обсудим лично.</p>
 								</details>
 
 
 								<details class="faq">
-									<summary>Можно ли записаться, если не знаю, какой массаж нужен?
+									<summary>Как записаться?
 		<svg
 			class="icon "
 			viewBox="0 0 24 24"
@@ -571,12 +678,12 @@
 			<path d="M12 5v14M5 12h14"/>
 		</svg>
 	</summary>
-									<p>Да. Выберите «Помогите выбрать» и расскажите, чего хочется от сеанса. Мы обсудим пожелания и определимся с форматом до записи.</p>
+									<p>Выберите массаж и удобное время в форме ниже — откроется чат со мной в Telegram с готовым сообщением. Можно также позвонить или записаться онлайн через DIKIDI.</p>
 								</details>
 
 
 								<details class="faq">
-									<summary>Как узнать стоимость и длительность?
+									<summary>Не знаю, какой массаж мне нужен
 		<svg
 			class="icon "
 			viewBox="0 0 24 24"
@@ -590,7 +697,26 @@
 			<path d="M12 5v14M5 12h14"/>
 		</svg>
 	</summary>
-									<p>Напишите мне выбранное направление и пожелания. Я уточню формат, продолжительность и стоимость до того, как мы подтвердим запись.</p>
+									<p>Выберите «Помогите выбрать» и опишите, что беспокоит или чего хочется от сеанса. Подскажу подходящий формат.</p>
+								</details>
+
+
+								<details class="faq">
+									<summary>Будет больно?
+		<svg
+			class="icon "
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			stroke-width="1.3"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+			aria-hidden="true"
+		>
+			<path d="M12 5v14M5 12h14"/>
+		</svg>
+	</summary>
+									<p>Нет, если вы этого не хотите. Интенсивность согласуем перед началом и подстроим по ходу сеанса.</p>
 								</details>
 
 
@@ -609,12 +735,12 @@
 			<path d="M12 5v14M5 12h14"/>
 		</svg>
 	</summary>
-									<p>В Электростали. Точный адрес и как добраться я сообщу лично при согласовании записи.</p>
+									<p>В частном кабинете в центре Электростали. Точный адрес и как пройти пришлю при подтверждении записи.</p>
 								</details>
 
 
 								<details class="faq">
-									<summary>Что делать, если планы изменились?
+									<summary>Что если планы изменились?
 		<svg
 			class="icon "
 			viewBox="0 0 24 24"
@@ -628,7 +754,7 @@
 			<path d="M12 5v14M5 12h14"/>
 		</svg>
 	</summary>
-									<p>Напишите мне в том же чате как можно раньше. Вместе подберём другое удобное время.</p>
+									<p>Напишите в том же чате как можно раньше — подберём другое время.</p>
 								</details>
 
 				</div>
@@ -651,12 +777,8 @@
 						<br />
 						Остальное обсудим лично.
 					</p>
-					<a
-						class="booking-contact"
-						href="https://t.me/vika_masssage"
-						target="_blank"
-						rel="noopener noreferrer"
-					>
+					<div class="booking-alt">
+						<a href="https://t.me/vika_masssage" target="_blank" rel="noopener noreferrer">
 
 		<svg
 			class="icon "
@@ -671,8 +793,41 @@
 			<path d="m3 11 18-7-4 17-6-5-4 3v-6l10-6-8 8"/>
 		</svg>
 	 @vika_masssage
-					</a>
-					<span class="booking-note">Запись подтверждается в переписке.</span>
+						</a>
+						<a href="tel:+79661724193">
+		<svg
+			class="icon "
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			stroke-width="1.3"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+			aria-hidden="true"
+		>
+			<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>
+		</svg>
+	 +7 (966) 172-41-93</a>
+						<a href="https://dikidi.ru/1996936" target="_blank" rel="noopener noreferrer">
+
+		<svg
+			class="icon "
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			stroke-width="1.3"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+			aria-hidden="true"
+		>
+			<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4m8-4v4"/>
+		</svg>
+	 Онлайн-запись в DIKIDI
+						</a>
+					</div>
+					<span class="booking-note">
+						Приём 09:00 — 21:00 · запись подтверждается в переписке.
+					</span>
 				</div>
 				<form
 					id="booking-form"
@@ -687,19 +842,25 @@
 						<select id="service" required>
 							<option value="" disabled selected>Выберите направление</option>
 
+										<option>Классический массаж</option>
+
+										<option>Массаж спины</option>
+
+										<option>Массаж шейно-воротниковой зоны</option>
+
 										<option>Расслабляющий массаж</option>
 
-										<option>Миофасциальный массаж</option>
+										<option>Релакс для нервной системы</option>
 
-										<option>Спортивный массаж</option>
+										<option>Балийский массаж всего тела</option>
 
 										<option>Лимфодренажный массаж</option>
 
-										<option>Восстанавливающий массаж</option>
+										<option>Карамельная липопластика</option>
 
-										<option>Массаж с глубокой проработкой мышц</option>
+										<option>Массаж рук с парафином</option>
 
-										<option>Массаж спины</option>
+										<option>Подарочный сертификат</option>
 
 										<option>Помогите выбрать</option>
 
@@ -727,7 +888,7 @@
 						placeholder="На что хочется обратить внимание?"
 					></textarea>
 					<p class="form-error" id="booking-error" role="alert" hidden></p>
-					<button class="button button-light booking-submit" type="submit">
+					<button class="button button-gold booking-submit" type="submit">
 						Продолжить в Telegram
 		<svg
 			class="icon "
@@ -761,31 +922,37 @@
 		<section id="contacts" class="section container contacts">
 			<div class="contacts-photo">
 				<img
-					src="./assets/card-1.jpg"
-					alt="Кабинет массажа: кушетка у окна, чистое бельё и принадлежности для сеанса"
+					src="./assets/cabinet.jpg"
+					alt="Кабинет массажа Виктории: кушетка с полотенцами, мягкий свет и живые растения"
 					width="1024"
-					height="1024"
+					height="1536"
 					loading="lazy"
 				/>
 			</div>
 			<div class="contacts-copy">
-				<p class="eyebrow">Место для спокойствия</p>
+				<p class="eyebrow">Кабинет</p>
 				<h2>
-					Рядом.
+					Тёплый свет.
 					<br />
-					<em>В Электростали.</em>
+					<em>Тишина. Вы.</em>
 				</h2>
 				<p class="lead">
-					Точный адрес и ориентиры
-					<br />
-					отправлю при записи.
+					Уютный частный кабинет в центре Электростали. Точный адрес пришлю при записи.
 				</p>
-				<p>
-					Принимаю по предварительной договорённости.
-					<br />
-					Напишите мне — выберем удобное время.
-				</p>
-				<a class="contact-phone" href="tel:+79661724193">+7 (966) 172-41-93</a>
+				<dl class="contact-list">
+					<div>
+						<dt>Часы приёма</dt>
+						<dd>09:00 — 21:00, по записи</dd>
+					</div>
+					<div>
+						<dt>Телефон</dt>
+						<dd><a class="contact-phone" href="tel:+79661724193">+7 (966) 172-41-93</a></dd>
+					</div>
+					<div>
+						<dt>Город</dt>
+						<dd>Электросталь, Московская область</dd>
+					</div>
+				</dl>
 				<div class="contact-links">
 					<a
 						class="text-link"
@@ -798,7 +965,10 @@
 					<a class="text-link" href="https://vk.ru/vika_masssage" target="_blank" rel="noopener noreferrer">
 						ВКонтакте
 					</a>
-					<a class="text-link" href="https://yandex.ru/maps/org/viktoriya/142887817344/" target="_blank" rel="noopener noreferrer">
+					<a class="text-link" href="https://dikidi.ru/1996936" target="_blank" rel="noopener noreferrer">
+						DIKIDI
+					</a>
+					<a class="text-link" href="https://yandex.ru/maps/org/viktoriya/142887817344/reviews/" target="_blank" rel="noopener noreferrer">
 						Отзывы на Яндексе
 					</a>
 				</div>
@@ -811,11 +981,8 @@
 				<div class="footer-top">
 
 		<a class="brand" href="./" aria-label="Виктория — главная">
-			<span>
-				Виктория
-				<span class="brand-flower">✳</span>
-			</span>
-			<small>частный мастер массажа</small>
+			<span>Виктория</span>
+			<small>массаж · Электросталь</small>
 		</a>
 
 					<p>
@@ -828,12 +995,14 @@
 							Telegram
 						</a>
 						<a href="https://vk.ru/vika_masssage" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+						<a href="https://dikidi.ru/1996936" target="_blank" rel="noopener noreferrer">DIKIDI</a>
+						<a href="tel:+79661724193">+7 (966) 172-41-93</a>
 					</div>
 				</div>
 				<div class="footer-bottom">
 					<span>© 2026 Виктория · Электросталь</span>
 					<a href="./info/">Об использовании сайта</a>
-					<span>По предварительной записи</span>
+					<span>Приём 09:00 — 21:00 по записи</span>
 				</div>
 			</div>
 		</footer>

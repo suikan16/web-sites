@@ -24,17 +24,20 @@
 карточке само по себе не подтверждает права на использование. До размещения владелец
 должен подтвердить права и согласия изображённых лиц; `photoPermissionsApproved` пока false.
 
-| Файл         | Содержание        | Источник                                                                                            |
-| ------------ | ----------------- | --------------------------------------------------------------------------------------------------- |
-| `card-1.jpg` | Кабинет           | `https://avatars.mds.yandex.net/get-altay/19766436/2a0000019d7c8a1ed2724b56dc872d54950d/XXL_height` |
-| `card-2.jpg` | Портрет мастера   | `https://avatars.mds.yandex.net/get-altay/17787346/2a0000019d7c8dc47fa4d2432ee5e46764d5/XXL_height` |
-| `card-4.jpg` | Мастер за работой | `https://avatars.mds.yandex.net/get-altay/19089265/2a000001a0aed051908c4e280e167ff41bb9/XXL_height` |
+| Файл          | Содержание      | Источник                                                                                            |
+| ------------- | --------------- | --------------------------------------------------------------------------------------------------- |
+| `card-2.jpg`  | Портрет мастера | `https://avatars.mds.yandex.net/get-altay/17787346/2a0000019d7c8dc47fa4d2432ee5e46764d5/XXL_height` |
+| `cabinet.jpg` | Кабинет         | Обложка профиля DIKIDI `https://f2.dikidi.net/c24/v23706/3ssp9d4oqf.jpg`                            |
+
+02.12.2026 из сайта убраны `card-1.jpg` (захламлённый кабинет) и `card-4.jpg` (размытое фото).
+Цены, длительность, часы 09:00–21:00, «250+ клиентов», подарочные сертификаты — из публичного
+профиля DIKIDI на 02.12.2026. Отзывы — сокращённые цитаты с Яндекс Карт и DIKIDI.
 
 ## Шрифты и графика
 
-Golos Text переиспользован локально из detailing-service вместе с OFL-лицензией.
-Cormorant Garamond regular/italic — официальный [Google Fonts](https://github.com/google/fonts/tree/main/ofl/cormorantgaramond),
-лицензия сохранена как `public/assets/Cormorant-OFL.txt`. Все файлы локальные,
+Шрифты: Playfair Display (заголовки) и Manrope (текст) — официальные файлы
+[Google Fonts](https://github.com/google/fonts/tree/main/ofl), лицензии OFL сохранены как
+`public/assets/Playfair-OFL.txt` и `public/assets/Manrope-OFL.txt`. Все файлы локальные,
 при просмотре нет запросов к Google Fonts или внешним фотохостингам.
 Простые SVG-иконки и favicon созданы в исходниках проекта.
 

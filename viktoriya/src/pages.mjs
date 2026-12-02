@@ -2,12 +2,20 @@ import { html } from './template.mjs';
 import { hero } from './sections/hero.mjs';
 import { about } from './sections/about.mjs';
 import { serviceSection } from './sections/services.mjs';
-import { detailsSection } from './sections/details.mjs';
+import { detailsSection, giftSection } from './sections/details.mjs';
+import { reviewsSection } from './sections/reviews.mjs';
 import { bookingSection, contactsSection } from './sections/booking.mjs';
 
 export function home() {
 	return (
-		hero() + about() + serviceSection() + detailsSection() + bookingSection() + contactsSection()
+		hero() +
+		about() +
+		serviceSection() +
+		reviewsSection() +
+		giftSection() +
+		detailsSection() +
+		bookingSection() +
+		contactsSection()
 	);
 }
 

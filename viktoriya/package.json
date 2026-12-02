@@ -1,0 +1,22 @@
+{
+	"name": "viktoriya-private-massage",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"format": "prettier --write .",
+		"format:check": "prettier --check .",
+		"dev": "node scripts/build.mjs && node server/index.mjs",
+		"start": "node server/index.mjs",
+		"build": "node scripts/build.mjs",
+		"build:production": "node scripts/build.mjs --production",
+		"test": "node --test tests/*.test.mjs",
+		"check": "node --check public/app.js && node --check public/booking.js && node scripts/build.mjs && node scripts/check.mjs && npm test"
+	},
+	"devDependencies": {
+		"prettier": "3.10.1"
+	}
+}
